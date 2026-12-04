@@ -27,3 +27,9 @@ Retrospective compiled December 3, 2026. Dates refer to development sessions; te
 - Private GitHub repository connected and documentation instructions and idea log committed.
 - Original-project-only documentation scope established.
 - Road tool history and this historical backlog committed.
+
+## December 3 — Inventory core and network foundation
+- Created five item definition assets and item instance, grid, equipment and integrated inventory controller scripts.
+- Local tests reported 57/57 grid, 63/63 equipment and 80/80 integrated checks passed (200 total).
+- SB_NetworkInventory compiled; prefab attachment, owner-only synchronization and multiplayer validation pending.
+- See [full development checkpoint](Inventory-Checkpoint-2026-12-03.md) for architecture, design decisions, road/server updates and exact resume step (Phase 3.5.2).
