@@ -13,19 +13,13 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 ## SB-002 — Visual direction
 - Origin: December 2–3 discussions.
 - Design status: preferred direction; implementation unverified.
-- Avoid excessively simplified low-poly city assets. Creator likes Rob Run/BattleBit-style stylized geometry and more detailed stylized reference examples. References are inspiration, not authorization to reuse third-party assets.
+- Avoid excessively simplified low-poly city assets. Favor stylized geometry with greater environmental detail.
 
 ## SB-003 — Inventory interface
-- Origin: December 3 discussion.
-- Design status: retained visual reference, not a finalized specification.
-- Right-side translucent overlay keeping the player and world visible; six-column bag grid with locked slots marked X; primary/secondary weapon, armor and bag slots; four-slot pouch; bottom quick-access hotbar; Tab to open and Esc to close in reference.
-- Reference screenshot: image(20261203-053407).png. Image not uploaded.
+- Design status: not finalized. StreetBound-specific specifications remain to be established.
 
 ## SB-004 — In-game menu
-- Origin: December 3 discussion.
-- Design status: retained visual reference, not a finalized specification.
-- Right-side translucent slide-out panel with live gameplay visible; player/server header; icon-and-text navigation; reference categories include authority, customization, shipments, land ownership, party, clan, mail, codex; notification dots and bottom settings/disconnect/community shortcuts.
-- Reference screenshot: image(20261203-054351).png. Image not uploaded.
+- Design status: not finalized. StreetBound-specific specifications remain to be established.
 
 ## SB-005 — Studio branding
 - Origin: December 2 discussion.
