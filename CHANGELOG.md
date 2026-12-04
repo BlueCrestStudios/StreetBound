@@ -16,3 +16,9 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - 200 local checks reported passed across three testers.
 - Added server-side network inventory initialization component; compilation passed, prefab integration pending.
 - See [development checkpoint](Development/Inventory-Checkpoint-2026-12-03.md) for exact resume instructions and remaining limitations.
+
+## December 4 — Multiplayer inventory and UI foundation
+- Completed server-side inventory prefab integration and two-client isolation validation.
+- Added standalone client build configuration and initial equipment/hotbar UI.
+- Added selective local input restrictions, cursor and Escape integration while retaining movement.
+- See [current checkpoint](Development/Inventory-Checkpoint-2026-12-04.md) for test results and [known issues](Development/Known-Issues.md) for unverified behavior.
