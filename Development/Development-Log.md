@@ -1,5 +1,5 @@
 # Development history
-Retrospective compiled December 3, 2026. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
+Retrospective compiled December 3, 2026; updated December 4. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
 
 ## November 30 — World planning
 - Established three-island city layout, residential north island, denser right island, two banks and three exits.
@@ -33,3 +33,8 @@ Retrospective compiled December 3, 2026. Dates refer to development sessions; te
 - Local tests reported 57/57 grid, 63/63 equipment and 80/80 integrated checks passed (200 total).
 - SB_NetworkInventory compiled; prefab attachment, owner-only synchronization and multiplayer validation pending.
 - See [full development checkpoint](Inventory-Checkpoint-2026-12-03.md) for architecture, design decisions, road/server updates and exact resume step (Phase 3.5.2).
+
+## December 4 — Multiplayer inventory validation and UI foundation
+- Phase 3.5.2 completed: player prefab integration, dedicated server and standalone client builds, concurrent clients and 18/18 server isolation checks.
+- Phase 3.5.3 started: floating equipment/hotbar layout and local-player inventory controls, with movement retained while inventory is open.
+- Current test totals, technical details and exact next step are maintained in the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). Remaining issues are tracked in Known-Issues.md.
