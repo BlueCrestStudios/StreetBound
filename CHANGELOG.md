@@ -10,3 +10,9 @@ Historical development milestones; no public release or game version asserted.
 - Created GitHub idea log, documentation instructions and historical development records.
 
 See Development/Development-Log.md for chronological detail and Development/Known-Issues.md for pending checks.
+
+## December 3 — Inventory foundation
+- Added item definitions, instances, grid, equipment and integrated inventory controller; five test assets.
+- 200 local checks reported passed across three testers.
+- Added server-side network inventory initialization component; compilation passed, prefab integration pending.
+- See [development checkpoint](Development/Inventory-Checkpoint-2026-12-03.md) for exact resume instructions and remaining limitations.
