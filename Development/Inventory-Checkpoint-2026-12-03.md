@@ -2,7 +2,9 @@
 BlueCrest Studios | Unity 6.3 LTS (6000.3.18f1), URP, Netcode for GameObjects
 Status is based on developer-reported results and conversation history; local Unity source was not independently inspected.
 
-## Resume here: Phase 3.5.2
+**Historical snapshot:** Superseded for resume instructions by the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). The status below reflects December 3, not current progress.
+
+## Original resume point: Phase 3.5.2
 SB_NetworkInventory.cs exists in the existing Networking folder and compiled without errors. It has NOT been attached to the player prefab. Open SB_PlayTest outside Play Mode, select NetworkManager and identify the configured player prefab (verify Inspector before editing). Attach only after verifying the correct prefab; test server-side initialization and then two independent clients. Disable tester Run On Start settings and save the scene. Do not modify unrelated working scripts.
 
 ## Technical foundation
