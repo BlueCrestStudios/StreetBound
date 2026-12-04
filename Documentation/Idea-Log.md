@@ -16,7 +16,9 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 - Avoid excessively simplified low-poly city assets. Favor stylized geometry with greater environmental detail.
 
 ## SB-003 — Inventory interface
-- Design status: not finalized. StreetBound-specific specifications remain to be established.
+- Initial design status (December 3): not finalized.
+- December 4 update: creator confirmed floating individual cells at 55% opacity, no enclosing panel/border or blur, backpack left of equipment on right side of screen, unavailable storage hidden; two wide weapon hotbar slots and four square item slots, numbered 1–6. Character movement, sprint and jump remain available while inventory is open; mouse-look and primary actions restricted. Smaller hotbar sizing remains flexible.
+- Implementation status: static layout and selective input foundation reported working; dynamic storage, item interactions and bindings pending. See [current checkpoint](../Development/Inventory-Checkpoint-2026-12-04.md).
 
 ## SB-004 — In-game menu
 - Design status: not finalized. StreetBound-specific specifications remain to be established.
