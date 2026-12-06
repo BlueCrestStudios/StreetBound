@@ -1,5 +1,5 @@
 # Known issues and outstanding validation
-Current as of December 4, 2026; results are creator-reported. Earlier status is preserved in Git history and the dated checkpoints.
+Current as of December 5, 2026; results are creator-reported. Earlier status is preserved in Git history and the dated checkpoints.
 
 | ID | Area | Issue / validation | Status |
 |---|---|---|---|
@@ -12,15 +12,20 @@ Current as of December 4, 2026; results are creator-reported. Earlier status is 
 | INV-002 | Inventory security | Server item registry, cross-inventory ownership/duplicate prevention, owner-only snapshots, RPC validation, rate limits and stable item catalog | Not implemented; local grid checks alone cannot prevent cross-player duplication |
 | INV-003 | Inventory functionality | Persistence/reconnect, world pickup/drop, automatic/cross-container stacking, splitting and swapping | Pending; disconnect currently discards inventory |
 | INV-004 | Equipment | Positive primary weapon and helmet equip tests | Pending |
-| INV-005 | Inventory UI | Dynamic backpack cells/vest pouches, item icons, drag/drop, rotation, placement feedback, hotbar bindings and key labels | Next phase; static UI shell implemented |
+| INV-005 | Inventory UI | Dynamic backpack cells/vest pouches, item icons, drag/drop, rotation, placement feedback, hotbar bindings and key labels | Paused at Phase 3.5.3 Step 8; static UI shell implemented |
 | INV-006 | Cursor | Escape closes inventory but cursor remains visible in Editor | Tab locking confirmed; suspected Editor behavior, standalone client verification pending |
 | INV-007 | Input | PrimaryAction restriction and separate aiming/weapon input verification | Deferred until gameplay actions exist |
 | INV-008 | HUD | Hotbar slightly overlaps status bars | Open; smaller hotbar proposed, not applied/confirmed |
 | BUG-002 | Dedicated server | Missing stat hash -915003867 on [BB] CorePlayer(Clone), returns 0 | Open; impact unverified |
 | BUG-003 | Physics | Two build warnings: meshes exceed 2,097,152 triangles with Fast Midphase | Open; collision impact unverified |
 
+| CAM-001 | Camera collision | Verify walls/obstacles, camera return damping and collision layers | Enabled; runtime test pending |
+| CAM-002 | Camera/input | Regression-test Q and Left Alt, recentering during movement, repeated Alt, Tab/Escape, respawn and disconnect | Basic host free-look/return confirmed; edge cases and dedicated multiplayer pending |
+| MOV-001 | Movement | Distinct walking/jogging/sprinting modes and control bindings | Planned; walking toggle vs hold undecided |
+| VEH-001 | Vehicles | MVC demo partial functionality, stiff handling and residual dependency/settings audit | MVC and demo removed; deferred, not integrated |
+
 V1.1 automatic T-junction repair was limited to valid branch/through-road configurations; four-way and end connections were scan-only in that version. Do not assume these limitations apply unchanged to V2.0.
 
 Build toolchain issue: initial Windows IL2CPP client build failed; installing Windows 11 SDK and restarting Unity resolved it in the reported build.
 
-For test counts, exact implementation state and next-session instructions, see the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md).
+For inventory test counts and paused work, see the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). For current player work and next steps, see the [December 5 checkpoint](Player-Checkpoint-2026-12-05.md).
