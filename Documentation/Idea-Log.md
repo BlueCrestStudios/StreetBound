@@ -14,6 +14,7 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 - Origin: December 2–3 discussions.
 - Design status: preferred direction; implementation unverified.
 - Avoid excessively simplified low-poly city assets. Favor stylized geometry with greater environmental detail.
+- December 5 refinement: simplified semi-realism with realistic proportions, natural balanced colors, selectively detailed geometry, clean natural daylight/soft shadows, believable materials and multiplayer-friendly performance. Subtle realistic textures are a provisional preference, not final. URP remains the chosen existing pipeline. Creator wants simple models to look realistic without excessive modeling labor; visual benchmark proposed, not confirmed created. Asset production deferred.
 
 ## SB-003 — Inventory interface
 - Initial design status (December 3): not finalized.
@@ -27,6 +28,13 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 - Origin: December 2 discussion.
 - Design status: Bluecrest selected; studio mark provisional.
 - Studio name should support multiple games and connect to the creator's Sgt_BlueBird identity.
+
+## SB-006 — Player movement and camera
+- Origin: December 5 creator feedback. Design status: closer camera between centered third-person and over-the-shoulder, refined toward over-the-shoulder; shoulder swapping and Left Alt independent look specifically requested.
+- Creator wants more dynamic movement than the initial basic controller. Q shoulder swap, hold Left Alt to look while running in original direction, release to return smoothly, reported working. Walk/jog/sprint control proposal pending; further crouch, vaulting and animation improvements remain proposals, not commitments. See [player checkpoint](../Development/Player-Checkpoint-2026-12-05.md).
+
+## SB-007 — Vehicle handling and assets
+- Origin: December 4–5 vehicle experiment. Creator wants less stiff handling and vehicles consistent with semi-realistic style; interest in original models due to difficulty finding suitable free cars. Custom assets and controller choice not finalized. MVC experiment ended and vehicle development deferred in favor of player feel. See player checkpoint for technical experiment details.
 
 ## New entries
 Use a stable SB identifier, date, creator's idea, design status, implementation status, and unresolved questions. Append dated changes rather than erasing prior decisions. AI suggestions remain separate until accepted.
