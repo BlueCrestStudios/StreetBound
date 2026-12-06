@@ -21,4 +21,10 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - Completed server-side inventory prefab integration and two-client isolation validation.
 - Added standalone client build configuration and initial equipment/hotbar UI.
 - Added selective local input restrictions, cursor and Escape integration while retaining movement.
-- See [current checkpoint](Development/Inventory-Checkpoint-2026-12-04.md) for test results and [known issues](Development/Known-Issues.md) for unverified behavior.
+- See [inventory checkpoint](Development/Inventory-Checkpoint-2026-12-04.md) for test results and [known issues](Development/Known-Issues.md) for unverified behavior.
+
+## December 5 — Player feel and visual direction
+- Added close third-person camera framing, Q shoulder swap and Left Alt independent look with smooth return; local runtime reported working.
+- Tuned existing movement baseline; enabled camera collision (verification pending).
+- Evaluated and removed MVC; deferred vehicle development. Established preferred graphical direction, with materials provisional.
+- See [current player checkpoint](Development/Player-Checkpoint-2026-12-05.md) for implementation and outstanding tests.
