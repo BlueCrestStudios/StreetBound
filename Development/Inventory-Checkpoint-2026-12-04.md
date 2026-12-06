@@ -1,6 +1,6 @@
 # StreetBound development checkpoint — December 4, 2026
 
-Current resume point: **Phase 3.5.3, Step 8 — Dynamic Backpack Grid.** This is a delta to the [December 3 checkpoint](Inventory-Checkpoint-2026-12-03.md), not a replacement for its historical record. Results are creator-reported; local Unity project files and builds are not backed up or independently tested by this documentation.
+**Paused inventory resume point: Phase 3.5.3, Step 8 — Dynamic Backpack Grid.** Current development focus has moved to the [December 5 player checkpoint](Player-Checkpoint-2026-12-05.md). The inventory status below reflects December 4. This is a delta to the [December 3 checkpoint](Inventory-Checkpoint-2026-12-03.md), not a replacement for its historical record. Results are creator-reported; local Unity project files and builds are not backed up or independently tested by this documentation.
 
 ## Phase 3.5.2 — Multiplayer inventory isolation (completed)
 - Verified the configured player prefab is Assets/Core/Prefabs/[BB] CorePlayer; attached SB_NetworkInventory to its root NetworkObject. Host initialization reported owner 0 and empty storage.
