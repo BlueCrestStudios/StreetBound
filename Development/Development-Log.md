@@ -1,5 +1,5 @@
 # Development history
-Retrospective compiled December 3, 2026; updated December 4. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
+Retrospective compiled December 3, 2026; updated December 5. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
 
 ## November 30 — World planning
 - Established three-island city layout, residential north island, denser right island, two banks and three exits.
@@ -38,3 +38,12 @@ Retrospective compiled December 3, 2026; updated December 4. Dates refer to deve
 - Phase 3.5.2 completed: player prefab integration, dedicated server and standalone client builds, concurrent clients and 18/18 server isolation checks.
 - Phase 3.5.3 started: floating equipment/hotbar layout and local-player inventory controls, with movement retained while inventory is open.
 - Current test totals, technical details and exact next step are maintained in the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). Remaining issues are tracked in Known-Issues.md.
+
+## December 4–5 — Vehicle experiment and art direction
+- MVC Community 1.5.3 installed, Entities compatibility issue resolved, demo partially functional. Creator disliked stiff driving feel; MVC and demo assets removed; vehicles deferred.
+- Creator selected simplified semi-realism, natural colors, selective detail and clean natural lighting. See [idea log](../Documentation/Idea-Log.md); visual benchmark proposed but not implemented.
+
+## December 5 — Player movement and camera
+- Close third-person camera framing and Q shoulder swapping established; camera collision enabled, awaiting obstacle test.
+- Tuned existing locomotion baseline; implemented Left Alt free-look and smooth yaw recentering without changing running heading. Final compilation and Editor gameplay reported working after restoring and correcting scripts.
+- Current implementation and exact resume point: [player checkpoint](Player-Checkpoint-2026-12-05.md). Inventory remains paused at its existing checkpoint.
