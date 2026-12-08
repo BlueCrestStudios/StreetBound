@@ -47,3 +47,11 @@ Retrospective compiled December 3, 2026; updated December 5. Dates refer to deve
 - Close third-person camera framing and Q shoulder swapping established; camera collision enabled, awaiting obstacle test.
 - Tuned existing locomotion baseline; implemented Left Alt free-look and smooth yaw recentering without changing running heading. Final compilation and Editor gameplay reported working after restoring and correcting scripts.
 - Current implementation and exact resume point: [player checkpoint](Player-Checkpoint-2026-12-05.md). Inventory remains paused at its existing checkpoint.
+
+## December 6–7 — Character rigs and animation testing
+- Created stylized male and female base characters, rigged with AccuRIG and prepared in Blender. Heights approximately 1.85 m and 1.71 m respectively. Both imported as Unity Humanoid avatars.
+- Repaired male shorts/thigh mesh separation by joining disconnected geometry; minor deformation remains accepted for development. Clothing may conceal imperfections; body masking is a future option.
+- Imported Mixamo X Bot@Walking into Assets/_StreetBound/Animations/Locomotion; configured Humanoid, Loop Time and Loop Pose. Created SB_Locomotion_Test and tested both characters in SB_PlayTest without replacing the existing player controller. Both play the shared clip with Apply Root Motion disabled.
+- Open issue: uneven foot placement, floor penetration and toe bending during walking on both characters. Foot IK did not resolve it; female resting feet appear flat. Root Y reference changed to Feet during testing. Exact final vertical bake setting not confirmed. Shared animation/retargeting or common rig workflow may be responsible; cause unconfirmed.
+- Resume: import a Standing Idle clip and test both characters using the existing test controller; compare planted feet before changing rigs. Preserve one Blender master and one Unity FBX per character, avoid redundant copies. Future movement goals include directional locomotion, simple sliding and parkour.
+- Testing is creator-reported; local Unity assets not independently inspected or committed.
