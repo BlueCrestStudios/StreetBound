@@ -27,4 +27,9 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - Added close third-person camera framing, Q shoulder swap and Left Alt independent look with smooth return; local runtime reported working.
 - Tuned existing movement baseline; enabled camera collision (verification pending).
 - Evaluated and removed MVC; deferred vehicle development. Established preferred graphical direction, with materials provisional.
-- See [current player checkpoint](Development/Player-Checkpoint-2026-12-05.md) for implementation and outstanding tests.
+- See [player checkpoint](Development/Player-Checkpoint-2026-12-05.md) for implementation and outstanding tests.
+
+## December 9 — Locomotion and character integration
+- Configured and tested four-motion locomotion blend; duplicated existing production controller, replaced locomotion clips and preserved jump/landing/turn states.
+- Configured female character within existing networked player prefab while retaining original rig as fallback and preserving clothing materials.
+- Identified missing landing-event receiver errors during initial integrated test. Relay proposed; implementation and validation pending. See [current checkpoint](Development/Character-Checkpoint-2026-12-09.md).
