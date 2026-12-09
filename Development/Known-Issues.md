@@ -1,5 +1,5 @@
 # Known issues and outstanding validation
-Current as of December 5, 2026; results are creator-reported. Earlier status is preserved in Git history and the dated checkpoints.
+Current as of December 9, 2026; results are creator-reported. Earlier status is preserved in Git history and the dated checkpoints.
 
 | ID | Area | Issue / validation | Status |
 |---|---|---|---|
@@ -21,11 +21,15 @@ Current as of December 5, 2026; results are creator-reported. Earlier status is 
 
 | CAM-001 | Camera collision | Verify walls/obstacles, camera return damping and collision layers | Enabled; runtime test pending |
 | CAM-002 | Camera/input | Regression-test Q and Left Alt, recentering during movement, repeated Alt, Tab/Escape, respawn and disconnect | Basic host free-look/return confirmed; edge cases and dedicated multiplayer pending |
-| MOV-001 | Movement | Distinct walking/jogging/sprinting modes and control bindings | Planned; walking toggle vs hold undecided |
+| MOV-001 | Movement | Distinct walking/jogging/sprinting modes and control bindings | Four-motion animation blend works; separate walking control not implemented, toggle vs hold undecided |
 | VEH-001 | Vehicles | MVC demo partial functionality, stiff handling and residual dependency/settings audit | MVC and demo removed; deferred, not integrated |
+
+| ANIM-001 | Animation events | Missing OnLand receiver on female Animator for Walk_N_Land and Run_N_Land | Open; Step 9.12 relay proposed, not created/tested |
+| ANIM-002 | Character integration | Female rig host locomotion/landing, remote-client sync, footstep/turn events, root motion, collider fit, elimination/respawn and camera/inventory regression | Integration configured; runtime validation pending |
+| ANIM-003 | Retargeting | Prior uneven foot placement/toe bending; clip/rig root settings and physical speed matching | Four-motion preview and original-model gameplay accepted for now; final female gameplay checks pending |
 
 V1.1 automatic T-junction repair was limited to valid branch/through-road configurations; four-way and end connections were scan-only in that version. Do not assume these limitations apply unchanged to V2.0.
 
 Build toolchain issue: initial Windows IL2CPP client build failed; installing Windows 11 SDK and restarting Unity resolved it in the reported build.
 
-For inventory test counts and paused work, see the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). For current player work and next steps, see the [December 5 checkpoint](Player-Checkpoint-2026-12-05.md).
+For inventory test counts and paused work, see the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). For previous camera work see the [December 5 checkpoint](Player-Checkpoint-2026-12-05.md). Current resume point: [December 9 character checkpoint](Character-Checkpoint-2026-12-09.md).
