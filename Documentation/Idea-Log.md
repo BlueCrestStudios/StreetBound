@@ -33,8 +33,13 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 - Origin: December 5 creator feedback. Design status: closer camera between centered third-person and over-the-shoulder, refined toward over-the-shoulder; shoulder swapping and Left Alt independent look specifically requested.
 - Creator wants more dynamic movement than the initial basic controller. Q shoulder swap, hold Left Alt to look while running in original direction, release to return smoothly, reported working. Walk/jog/sprint control proposal pending; further crouch, vaulting and animation improvements remain proposals, not commitments. See [player checkpoint](../Development/Player-Checkpoint-2026-12-05.md).
 
+- December 6–9 update: creator wants fluid directional movement, simple sliding and parkour; four-motion in-place locomotion blend accepted for now. Existing movement controller drives Speed; independent walk control, directional blending, crouch, slide and parkour remain future work. Female character integration is in progress, pending animation event and network checks. See [character checkpoint](../Development/Character-Checkpoint-2026-12-09.md).
+
 ## SB-007 — Vehicle handling and assets
 - Origin: December 4–5 vehicle experiment. Creator wants less stiff handling and vehicles consistent with semi-realistic style; interest in original models due to difficulty finding suitable free cars. Custom assets and controller choice not finalized. MVC experiment ended and vehicle development deferred in favor of player feel. See player checkpoint for technical experiment details.
+
+## SB-008 — Character visuals and modular outfits
+- Origin: December 6–9 character development. Male and female Humanoid bases and separately rendered clothing; creator prefers distinct character movement and preserving original outfit materials. Female outfit test rig integrated into existing player prefab, original model retained as fallback. Final materials, customization, selection, clothing compatibility and male integration remain unverified or future work. See character checkpoint.
 
 ## New entries
 Use a stable SB identifier, date, creator's idea, design status, implementation status, and unresolved questions. Append dated changes rather than erasing prior decisions. AI suggestions remain separate until accepted.
