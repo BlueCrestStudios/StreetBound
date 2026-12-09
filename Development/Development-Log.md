@@ -1,5 +1,5 @@
 # Development history
-Retrospective compiled December 3, 2026; updated December 5. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
+Retrospective compiled December 3, 2026; updated December 9. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
 
 ## November 30 — World planning
 - Established three-island city layout, residential north island, denser right island, two banks and three exits.
@@ -53,5 +53,11 @@ Retrospective compiled December 3, 2026; updated December 5. Dates refer to deve
 - Repaired male shorts/thigh mesh separation by joining disconnected geometry; minor deformation remains accepted for development. Clothing may conceal imperfections; body masking is a future option.
 - Imported Mixamo X Bot@Walking into Assets/_StreetBound/Animations/Locomotion; configured Humanoid, Loop Time and Loop Pose. Created SB_Locomotion_Test and tested both characters in SB_PlayTest without replacing the existing player controller. Both play the shared clip with Apply Root Motion disabled.
 - Open issue: uneven foot placement, floor penetration and toe bending during walking on both characters. Foot IK did not resolve it; female resting feet appear flat. Root Y reference changed to Feet during testing. Exact final vertical bake setting not confirmed. Shared animation/retargeting or common rig workflow may be responsible; cause unconfirmed.
-- Resume: import a Standing Idle clip and test both characters using the existing test controller; compare planted feet before changing rigs. Preserve one Blender master and one Unity FBX per character, avoid redundant copies. Future movement goals include directional locomotion, simple sliding and parkour.
+- Historical resume plan: import a Standing Idle clip and test both characters using the existing test controller; compare planted feet before changing rigs. Preserve one Blender master and one Unity FBX per character, avoid redundant copies. Future movement goals include directional locomotion, simple sliding and parkour.
 - Testing is creator-reported; local Unity assets not independently inspected or committed.
+
+## December 9 — Locomotion and female character integration
+- UAL1 reimport/recovery reported working; standalone four-motion Blend Tree (idle/walk/jog/sprint) preview and manual Play Mode tests passed per creator.
+- Duplicated CoreAnimator controller as SB_PlayerAnimator; retained existing Speed parameter, movement-driven CoreAnimator script, jump/landing and turn states. Four new locomotion clips and provisional thresholds accepted on original rig in Host gameplay.
+- Nested female rig under Armature_Core, configured its own avatar/controller, redirected network Animator and VisualsAddon references, disabled original geometry and Animator while preserving fallback. Cleared material sets to retain outfit materials.
+- First integrated host test reported missing OnLand receivers on Walk_N_Land and Run_N_Land. Proposed child Animation Event Relay; creation and test pending. See [current checkpoint](Character-Checkpoint-2026-12-09.md) for exact Step 9.12 and validation requirements. Earlier December 6–7 walking/foot-placement observations remain historical; definitive fix not established.
