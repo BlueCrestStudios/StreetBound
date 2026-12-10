@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.5 — external loot containers and world interaction (proposed next phase). Phase 3.5.4 Steps 8.3–8.8 passed single-Host validation. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
+> **Current focus:** Phase 3.5.6 — reusable loot tables and automatic loot sources (proposed next phase). Phase 3.5.5 Steps 1–8 passed reported single-Host validation. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
 
 ## 🟢 Implemented
 
@@ -34,6 +34,12 @@
 | Hotbar assignment (8.6) | Weapon slots mirror equipment; eligible item assignments follow instance across storage and clear on removal by merge; selection local. Actual item use pending. |
 | Personal G-hover transfer (8.7) | First compatible available cell in other personal container; no click, no repeat/return loop within hold, full destination unchanged, stale requests rejected. External destination priority undecided. |
 | Personal inventory regression (8.8) | Host selection, rendering, synchronization, cancellation, Space rotation, jumping and movement with inventory open, initialization and shutdown passed. Zero compilation errors; two known JumpLand/OnLand runtime errors remain. Remote-client testing deferred. |
+| Universal interaction and prompts (3.5.5 Steps 1–2) | Integrated SB_NetworkInteractable with existing Blocks interaction and left-mouse binding; distance, availability and permission rejection; prompt hides on access loss. |
+| Controlled world pickups (Step 3) | Pickup remains when storage unavailable, collected exactly once when space available; SB_BandagePickup prefab. |
+| Fixed-content loot containers (Step 4) | SB_LootContainer server-owned grid with Inspector-configured stacks; SB_SupplyCrate prefab; weighted loot and persistence not implemented. |
+| External inventory UI and transfers (Steps 5–6) | Existing grid renderer reused; rotated footprints, names, quantities; bidirectional dragging, rotation and merging; invalid placements and stale sessions rejected; session revoked on close/range loss. |
+| External G-hover transfers (Step 7) | External to backpack first then compatible vest; personal to open crate; full destination unchanged; no bounce within hold; personal routing restored on close. |
+| World interaction regression (Step 8) | Reported Host regression passed for previous inventory features, movement, jump, initialization and shutdown. Zero compilation errors; known OnLand runtime error remains; remote-client behavior untested. |
 
 ## 🟡 Needs work
 
@@ -42,10 +48,10 @@
 | Player movement | Basic spawning and movement prototype | Complete movement gameplay and testing. |
 | Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
-| Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
-| Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
+| Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Core personal/external interactions Host-tested; persistence, global ownership/security and remote-client validation remain. |
+| Item sprites and world models | Asset fields exist | Controlled pickup prefab tested; inventory icons and held/equipped models remain. |
 | Hotbar gameplay use | Assignment and local selection Host-tested | Weapon and consumable use integration remains. |
-| Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view now implemented; validated requests, duplication prevention and remote-client validation remain. |
+| Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view and validated transfer requests implemented in tested scope; broader duplication prevention, rate limits and remote-client validation remain. |
 | Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
 
 ## 🔴 Not started
@@ -58,7 +64,7 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Health, damage, healing, consumables, death and respawning
 - [ ] Weapons, ammunition, aiming, firing, reloading and damage
 - [ ] Primary/secondary weapon and protective equipment gameplay integration
-- [ ] Ground item pickups and controlled world item spawning; manual player inventory-to-ground dropping is prohibited. Discard-with-confirmation and death loot container are proposals, not finalized.
+- [ ] Future controlled world spawning and lifecycle integration; manual player inventory-to-ground dropping prohibited. Discard and death loot behavior undecided.
 - [ ] Inventory persistence and transaction validation
 
 ### Item creation and economy
@@ -74,12 +80,9 @@ Features below are planned or proposed, with no confirmed implementation in the 
 
 ### Interactions, loot and security
 - [ ] Configurable loot interaction modes: open container UI, instant collection, smash-and-grab (e.g. jewelry display cases), search-and-collect and locked access. Automatic sources reference reusable loot pools, not populated inventories; generate items on interaction only when valid placement/stack capacity permits, with no overflow items or stored leftovers. Server-authoritative collection, depletion/respawn state and duplicate prevention. Define roll limits and no-space/retry policy during implementation.
-- [ ] Universal interaction component
-- [ ] Universal lootable GameObject component (SB_LootContainer): name, grid dimensions, loot table, ownership, interaction range
-- [ ] Fixed and randomized loot; weighted reusable loot tables, quantities and location-specific pools
+- [ ] Randomized loot; weighted reusable loot tables, quantities and location-specific pools (fixed Inspector contents implemented).
 - [ ] Configurable loot respawning and persistent personal containers
-- [ ] Player-to-container item transfers
-- [ ] G + hover quick transfer: while inventory is open, hold G and sweep the cursor over items to request transfers between eligible inventories without dragging. Server validates source, destination, access, identity, capacity and stacking; rate-limit and deduplicate requests. Items that cannot fit stay in source; no world drops. Destination priority and partial-stack policy to be finalized. Spacebar is the chosen rotation binding during drag, preserving jump otherwise.
+- [ ] Remote-client validation and request rate-limit audit for G-hover transfers; personal and external Host routing implemented.
 - [ ] Universal lockable component independent of loot containers
 - [ ] Interactive skill-based lockpicking with difficulty and tool durability/breakage
 - [ ] Fictional rotary dial safe cracking minigame, including gas station backroom safes
