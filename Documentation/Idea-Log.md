@@ -42,4 +42,4 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 - Origin: December 6–9 character development. Male and female Humanoid bases and separately rendered clothing; creator prefers distinct character movement and preserving original outfit materials. Female outfit test rig integrated into existing player prefab, original model retained as fallback. Final materials, customization, selection, clothing compatibility and male integration remain unverified or future work. See character checkpoint.
 
 ## New entries
-Use a stable SB identifier, date, creator's idea, design status, implementation status, and unresolved questions. Append dated changes rather than erasing prior decisions. AI suggestions remain separate until accepted.
+Use a stable SB identifier, date, creator's idea, design status, implementation status, and unresolved questions. Append dated changes rather than erasing prior decisions. Proposed features remain separate until accepted.
