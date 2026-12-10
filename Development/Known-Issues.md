@@ -33,3 +33,8 @@ V1.1 automatic T-junction repair was limited to valid branch/through-road config
 Build toolchain issue: initial Windows IL2CPP client build failed; installing Windows 11 SDK and restarting Unity resolved it in the reported build.
 
 For inventory test counts and paused work, see the [December 4 checkpoint](Inventory-Checkpoint-2026-12-04.md). For previous camera work see the [December 5 checkpoint](Player-Checkpoint-2026-12-05.md). Current resume point: [December 9 character checkpoint](Character-Checkpoint-2026-12-09.md).
+
+### December 9 evening validation delta
+- ANIM-003: creator confirmed natural bending of both feet in corrected standalone UAL1 walk test; jog/sprint playback passed. Production female foot alignment and physical speed matching remain pending.
+- ANIM-004: custom female idle reported working in-game; custom Cascadeur walk (`SB_Female_Walk_01.casc`, 30 FPS, frames 0–32) in progress. Loop, export/import, gameplay blend and jog/sprint regression pending.
+- ANIM-001 remains unverified; later idle success does not establish relay implementation or landing-event resolution. Latest active authoring task is custom walk, rather than the earlier relay proposal.
