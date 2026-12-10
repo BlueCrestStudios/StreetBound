@@ -24,8 +24,8 @@
 | Manual storage tester | Equip backpack, equip vest, remove test equipment; add bandage action compiled and worked on Host. |
 | Inventory opening and closing | Existing Tab handling, local player detection and selective input blocking in UI controller. |
 | Owner-only capacity variables | Server-writable backpack columns/rows and vest pouch count implemented. |
-| Stored item synchronization and display (Step 6) | Codex-reported Host validation: owner-only server-written item list; names, quantities, placement, rotation and vest pouches render correctly; same-capacity stack update and one label per item confirmed. Zero Console errors; remote-client replication not tested. |
-| Inventory item selection (Step 7) | Codex-reported single Host test: instance-ID selection, full footprint including rotated multi-cell hit testing, vest selection, empty-cell/close/removal clearing, stack update retains selection; zero Console errors. |
+| Stored item synchronization and display (Step 6) | Reported Host validation: owner-only server-written item list; names, quantities, placement, rotation and vest pouches render correctly; same-capacity stack update and one label per item confirmed. Zero Console errors; remote-client replication not tested. |
+| Inventory item selection (Step 7) | Reported single Host test: instance-ID selection, full footprint including rotated multi-cell hit testing, vest selection, empty-cell/close/removal clearing, stack update retains selection; zero Console errors. |
 
 ## 🟡 Needs work
 
