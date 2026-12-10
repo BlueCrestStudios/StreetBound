@@ -50,7 +50,7 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Health, damage, healing, consumables, death and respawning
 - [ ] Weapons, ammunition, aiming, firing, reloading and damage
 - [ ] Primary/secondary weapon and protective equipment gameplay integration
-- [ ] Ground item pickups, dropping and world item spawning
+- [ ] Ground item pickups and controlled world item spawning; manual player inventory-to-ground dropping is prohibited. Discard-with-confirmation and death loot container are proposals, not finalized.
 - [ ] Inventory persistence and transaction validation
 
 ### Item creation and economy
