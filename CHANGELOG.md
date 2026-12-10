@@ -33,3 +33,7 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - Configured and tested four-motion locomotion blend; duplicated existing production controller, replaced locomotion clips and preserved jump/landing/turn states.
 - Configured female character within existing networked player prefab while retaining original rig as fallback and preserving clothing materials.
 - Identified missing landing-event receiver errors during initial integrated test. Relay proposed; implementation and validation pending. See [current checkpoint](Development/Character-Checkpoint-2026-12-09.md).
+
+### December 9 — Evening animation progress
+- Custom female idle reported working in-game; began authoring custom in-place walk in Cascadeur. Walk completion and gameplay integration pending.
+- Recovered corrected standalone UAL1 walking setup and both-feet validation; production foot alignment remains unverified.
