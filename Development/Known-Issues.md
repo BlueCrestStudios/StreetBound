@@ -38,3 +38,7 @@ For inventory test counts and paused work, see the [December 4 checkpoint](Inven
 - ANIM-003: creator confirmed natural bending of both feet in corrected standalone UAL1 walk test; jog/sprint playback passed. Production female foot alignment and physical speed matching remain pending.
 - ANIM-004: custom female idle reported working in-game; custom Cascadeur walk (`SB_Female_Walk_01.casc`, 30 FPS, frames 0–32) in progress. Loop, export/import, gameplay blend and jog/sprint regression pending.
 - ANIM-001 remains unverified; later idle success does not establish relay implementation or landing-event resolution. Latest active authoring task is custom walk, rather than the earlier relay proposal.
+
+### December 10 — Inventory rotation test
+- ANIM-001 remains open: three JumpLand OnLand receiver errors on SB_Female_Outfit_01 during Host jump testing. Rotation and jump isolation passed; animation repair deferred.
+- Prior inventory Update null reference did not recur during initialization or Host shutdown in Step 8.2; root cause not documented.
