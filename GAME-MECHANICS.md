@@ -73,6 +73,7 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Fixed and randomized loot; weighted reusable loot tables, quantities and location-specific pools
 - [ ] Configurable loot respawning and persistent personal containers
 - [ ] Player-to-container item transfers
+- [ ] G + hover quick transfer: while inventory is open, hold G and sweep the cursor over items to request transfers between eligible inventories without dragging. Server validates source, destination, access, identity, capacity and stacking; rate-limit and deduplicate requests. Items that cannot fit stay in source; no world drops. Destination priority and partial-stack policy to be finalized. Spacebar is the chosen rotation binding during drag, preserving jump otherwise.
 - [ ] Universal lockable component independent of loot containers
 - [ ] Interactive skill-based lockpicking with difficulty and tool durability/breakage
 - [ ] Fictional rotary dial safe cracking minigame, including gas station backroom safes
