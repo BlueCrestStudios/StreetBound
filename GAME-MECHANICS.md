@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.4, Step 8.2 — item rotation during backpack dragging (next proposed step; Step 8.1 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
+> **Current focus:** Phase 3.5.4, Step 8.3 — cross-storage transfers (next proposed step; Step 8.2 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
 
 ## 🟢 Implemented
 
@@ -27,6 +27,7 @@
 | Stored item synchronization and display (Step 6) | Reported Host validation: owner-only server-written item list; names, quantities, placement, rotation and vest pouches render correctly; same-capacity stack update and one label per item confirmed. Zero Console errors; remote-client replication not tested. |
 | Inventory item selection (Step 7) | Reported single Host test: instance-ID selection, full footprint including rotated multi-cell hit testing, vest selection, empty-cell/close/removal clearing, stack update retains selection; zero Console errors. |
 | Backpack drag and drop (Step 8.1) | Reported single Host validation: translucent cell-snapped preview, preserved cursor offset and rotated footprint, valid/invalid placement feedback, server validation of ownership, identity, source state and destination, cancellation outside backpack/on close, stack quantity preserved. Stale positions, unknown IDs and vest IDs rejected. Zero final Console errors. Remote-client validation deferred. |
+| Backpack item rotation (Step 8.2) | Reported Host validation: Spacebar rotates once per press, respects canRotate, updates preview and cursor anchor, validates and commits position/rotation atomically, preserves identity/quantity/selection and cancellation. Jump suppressed during drag and works otherwise. Zero compilation errors; previous null reference not observed on initialization/shutdown. Three existing landing-event runtime errors remain. |
 
 ## 🟡 Needs work
 
@@ -36,7 +37,7 @@
 | Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
 | Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
-| Inventory drag/drop and equipment interaction | Backpack repositioning and local item selection implemented and Host-tested | Rotation controls, cross-storage transfers, stacking and equip/unequip controls remain. Manual ground dropping prohibited. |
+| Inventory drag/drop and equipment interaction | Backpack repositioning, rotation and local item selection implemented and Host-tested | Cross-storage transfers, stacking and equip/unequip controls remain. Manual ground dropping prohibited. |
 | Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
 | Hotbar | UI container and item eligibility field exist | Implement assignment and use. |
 | Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view now implemented; validated requests, duplication prevention and remote-client validation remain. |
