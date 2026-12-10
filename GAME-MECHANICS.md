@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.4, Step 8.3 — cross-storage transfers (next proposed step; Step 8.2 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
+> **Current focus:** Phase 3.5.5 — external loot containers and world interaction (proposed next phase). Phase 3.5.4 Steps 8.3–8.8 passed single-Host validation. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
 
 ## 🟢 Implemented
 
@@ -28,6 +28,12 @@
 | Inventory item selection (Step 7) | Reported single Host test: instance-ID selection, full footprint including rotated multi-cell hit testing, vest selection, empty-cell/close/removal clearing, stack update retains selection; zero Console errors. |
 | Backpack drag and drop (Step 8.1) | Reported single Host validation: translucent cell-snapped preview, preserved cursor offset and rotated footprint, valid/invalid placement feedback, server validation of ownership, identity, source state and destination, cancellation outside backpack/on close, stack quantity preserved. Stale positions, unknown IDs and vest IDs rejected. Zero final Console errors. Remote-client validation deferred. |
 | Backpack item rotation (Step 8.2) | Reported Host validation: Spacebar rotates once per press, respects canRotate, updates preview and cursor anchor, validates and commits position/rotation atomically, preserves identity/quantity/selection and cancellation. Jump suppressed during drag and works otherwise. Zero compilation errors; previous null reference not observed on initialization/shutdown. Three existing landing-event runtime errors remain. |
+| Cross-storage transfers (8.3) | Host-tested backpack-to-vest, vest-to-backpack and pouch-to-pouch moves; identity/quantity preserved; occupied/incompatible destinations rejected. |
+| Stack splitting and merging (8.4) | Quantity selector creates split instance; merge preserves receiving ID and stack maximum; remainder retained; full storage and stale requests safe. |
+| Equipment interaction (8.5) | Pistol slot restrictions, filled vest removal blocked, empty vest capacity removed/restored on unequip/re-equip. |
+| Hotbar assignment (8.6) | Weapon slots mirror equipment; eligible item assignments follow instance across storage and clear on removal by merge; selection local. Actual item use pending. |
+| Personal G-hover transfer (8.7) | First compatible available cell in other personal container; no click, no repeat/return loop within hold, full destination unchanged, stale requests rejected. External destination priority undecided. |
+| Personal inventory regression (8.8) | Host selection, rendering, synchronization, cancellation, Space rotation, jumping and movement with inventory open, initialization and shutdown passed. Zero compilation errors; two known JumpLand/OnLand runtime errors remain. Remote-client testing deferred. |
 
 ## 🟡 Needs work
 
@@ -37,9 +43,8 @@
 | Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
 | Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
-| Inventory drag/drop and equipment interaction | Backpack repositioning, rotation and local item selection implemented and Host-tested | Cross-storage transfers, stacking and equip/unequip controls remain. Manual ground dropping prohibited. |
 | Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
-| Hotbar | UI container and item eligibility field exist | Implement assignment and use. |
+| Hotbar gameplay use | Assignment and local selection Host-tested | Weapon and consumable use integration remains. |
 | Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view now implemented; validated requests, duplication prevention and remote-client validation remain. |
 | Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
 
