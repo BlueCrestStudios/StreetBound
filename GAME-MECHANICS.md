@@ -1,90 +1,121 @@
-# StreetBound — Game Mechanics & Feature Backlog
+# StreetBound — Game Mechanics Dashboard
 
-BlueCrest Studios | Updated 2026-12-10
+**BlueCrest Studios | Updated December 10, 2026**
 
-Living design checklist, separate from development logs. This is not a claim that every feature is implemented. [x] means the stated narrow milestone is verified or implemented as described; [ ] means planned, incomplete or deferred. Proposed details remain subject to approval. Gameplay first: use Host testing, retain server authority, defer multiplayer integration/regression and visual polish.
+[🟢 Implemented](#-implemented) · [🟡 Needs work](#-needs-work) · [🔴 Not started](#-not-started) · [⚪ Deferred](#-deferred)
 
-## Core movement and player
-- [x] Basic player spawning and movement prototype
-- [x] Sprint/stamina initial Host test; stamina HUD hidden
-- [ ] Fluid directional locomotion, crouch and crouch walking
+| Status | Meaning |
+|---|---|
+| 🟢 IMPLEMENTED | The specific listed milestone is complete within its stated scope. Host-tested does not mean multiplayer-certified. |
+| 🟡 NEEDS WORK | Prototype, backend, partial implementation or active development; remaining work is listed. |
+| 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
+| ⚪ DEFERRED | Intentionally postponed. |
+
+> **Current focus:** Phase 3.5.4, Step 6 — display stored items in the inventory UI. Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
+
+## 🟢 Implemented
+
+| Feature / milestone | Verified scope |
+|---|---|
+| Item definition asset fields | IDs, names, categories, descriptions, dimensions, rotation, stack settings, sprite and world prefab references exist. |
+| Dynamic backpack grid | 6 × 3 cells appeared on Host. |
+| Dynamic vest pouch grid | Two pouches appeared on Host. |
+| Dynamic storage removal | Both backpack and vest cells disappeared on Host. |
+| Manual storage tester | Equip backpack, equip vest, remove test equipment; add bandage action compiled and worked on Host. |
+| Inventory opening and closing | Existing Tab handling, local player detection and selective input blocking in UI controller. |
+| Owner-only capacity variables | Server-writable backpack columns/rows and vest pouch count implemented. |
+
+## 🟡 Needs work
+
+| Feature | What exists | Remaining work |
+|---|---|---|
+| Player movement | Basic spawning and movement prototype | Complete movement gameplay and testing. |
+| Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
+| Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
+| Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
+| **Stored item display (CURRENT)** | Grid generation, item position and quantity data; test bandage added | Show item names, stack counts, dimensions and positions in UI. |
+| Inventory drag/drop and equipment interaction | Backend methods exist | Add UI selection, dragging, dropping, rotation, stacking and equip/unequip controls. |
+| Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
+| Hotbar | UI container and item eligibility field exist | Implement assignment and use. |
+| Inventory network architecture | Server authority and owner-only capacity fields | Owner-only item data, validated requests, duplication prevention; integration deferred. |
+| Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
+
+## 🔴 Not started
+
+Features below are planned or proposed, with no confirmed implementation in the available record. Exact balance and unapproved design details remain open.
+
+### Player and combat
 - [ ] Simple sliding and limited omnidirectional movement
-- [ ] Parkour: vaulting and mantling (proposed specifics)
+- [ ] Parkour (vaulting/mantling proposed)
 - [ ] Health, damage, healing, consumables, death and respawning
-- [ ] Animation/visual refinement (deferred)
-
-## Inventory and items
-- [x] Item definitions with unique IDs, names, descriptions, categories, dimensions, rotation, stack settings, sprite and world prefab fields
-- [x] Inventory backend: unique instances, grid placement, move, transfer, stack, equip/unequip, removal and validation
-- [x] Dynamic backpack 6×3 and two vest pouches; equipment removal tested on Host
-- [x] Manual tester adds bandage to backpack
-- [ ] Display actual items, names, stack counts and footprints (current)
-- [ ] Selection, drag/drop, rotation, stacking, equipment interaction
-- [ ] Hotbar assignment and usage
-- [ ] Ground pickups and drops; world item spawning
-- [ ] Inventory sprites, held/equipped models and world prefab integration
-- [ ] Item rarity per definition; proposed Common/Uncommon/Rare/Epic/Legendary
-- [ ] Editable base value per item; separate rarity, price and loot probability
-- [ ] Item effects, condition/durability, trade permissions and legal/contraband classification (proposed)
+- [ ] Weapons, ammunition, aiming, firing, reloading and damage
+- [ ] Primary/secondary weapon and protective equipment gameplay integration
+- [ ] Ground item pickups, dropping and world item spawning
 - [ ] Inventory persistence and transaction validation
 
-## Interactions, loot and security
-- [ ] Universal interaction component
-- [ ] Universal lootable GameObject component (SB_LootContainer concept), configurable name, grid dimensions, loot table, ownership and interaction range
-- [ ] Fixed/random loot, reusable weighted loot tables, quantities and location-specific pools
-- [ ] Configurable loot respawning; persistent personal storage
-- [ ] Transfer items between container and player inventory
-- [ ] Universal lockable component independent of loot containers
-- [ ] Interactive skill-based lockpicking minigame, configurable difficulty, tool durability and breakage
-- [ ] Fictional rotary dial safe cracking minigame, e.g. gas station backroom safe
-- [ ] Key-based locks, keypad codes, electronic hacking (proposed)
-- [ ] Search time, alarms, automatic relocking and crime triggers (proposed)
-
-## Combat and equipment
-- [ ] Weapons, ammunition, aiming, firing, reloading and damage
-- [ ] Primary/secondary weapons, helmets, vests and backpacks integrated with gameplay
-- [ ] Civilian self-defense limited to handguns during a robbery encounter
-- [ ] Looting defeated opponents subject to role rules and balancing
-
-## Roles, crime and police
-- [ ] Civilian jobs, businesses and lawful income
-- [ ] Criminal robberies, illegal markets and criminal progression
-- [ ] Police response, investigation, arrests and consequences (design details pending)
-- [ ] Roleplay robbery interactions with civilians; avoid unrestricted griefing
-- [ ] Civilians may defend themselves during a robbery; successful defenders can loot defeated attackers (high risk/high reward)
-- [ ] Group size limits; exact limits pending
-- [ ] Gas station/store robbery: backroom safe, interactive puzzle, loot and escape; optional alarms
-- [ ] Bank robbery objectives and vault security (proposed)
-- [ ] Territory and reputation systems (proposed)
-- [ ] Death/loot consequences and edge cases need full rules verification
-
-## Economy, property and progression
+### Item creation and economy
+- [ ] Item rarity: proposed Common, Uncommon, Rare, Epic, Legendary
+- [ ] Editable base monetary value per item, separate from rarity and spawn chance
+- [ ] Item effects, durability/condition, trade permissions and legal/contraband classification (proposed)
 - [ ] Earn, spend and persist in-game money
-- [ ] Shops, buying/selling, merchant-specific multipliers and player trading
+- [ ] Shops, buying/selling, merchant pricing multipliers and player trading
 - [ ] Pawnshops and black markets (proposed)
 - [ ] Jobs, rewards, progression and economic balancing
 - [ ] Property/housing and personal storage
-- [ ] Hotel or owned-home respawn choice (previously discussed; detailed rules pending)
+- [ ] Hotel or owned-home respawn choice (detailed rules pending)
 
-## Vehicles and world
+### Interactions, loot and security
+- [ ] Universal interaction component
+- [ ] Universal lootable GameObject component (SB_LootContainer): name, grid dimensions, loot table, ownership, interaction range
+- [ ] Fixed and randomized loot; weighted reusable loot tables, quantities and location-specific pools
+- [ ] Configurable loot respawning and persistent personal containers
+- [ ] Player-to-container item transfers
+- [ ] Universal lockable component independent of loot containers
+- [ ] Interactive skill-based lockpicking with difficulty and tool durability/breakage
+- [ ] Fictional rotary dial safe cracking minigame, including gas station backroom safes
+- [ ] Key-based locks, keypad codes and electronic hacking (proposed)
+- [ ] Search duration, alarms, relocking and crime triggers (proposed)
+
+### Civilian, criminal and police gameplay
+- [ ] Civilian jobs, businesses and lawful income
+- [ ] Criminal robberies, illegal markets and criminal progression
+- [ ] Police response, investigation, arrests and consequences (details pending)
+- [ ] Roleplay robbery interactions with civilians; prevent unrestricted griefing
+- [ ] Civilian handgun-only self-defense during robbery encounters
+- [ ] Successful civilian defenders may loot defeated attackers (high risk/high reward)
+- [ ] Group size limits (exact limits pending)
+- [ ] Gas station/store robbery: backroom safe, interactive puzzle, loot, escape and optional alarms
+- [ ] Bank robbery objectives and vault security (proposed)
+- [ ] Territory and reputation (proposed)
+- [ ] Death/loot consequences and edge cases (rules pending verification)
+
+### Vehicles and world
 - [ ] Vehicle controller integration and playable driving
-- [ ] Vehicle interaction and trunk inventories
-- [ ] Original city integration, roads, shops, residences, banks and public services
-- [ ] Road network tool persistence/regeneration improvements (verify current status)
+- [ ] Vehicle interaction and trunk storage
+- [ ] Original city integration: roads, shops, residences, banks and public services
 
-## Developer toolkit
-- [x] Existing Road Network Tool and ScriptableObject item definitions
-- [ ] Central Item Creator / Item & Economy Editor: asset assignment, rarity, price, bulk balancing and validation
+### Developer tools
+- [ ] Central StreetBound Item & Economy Editor: asset assignment, rarity, pricing, bulk balancing and validation
 - [ ] Loot Table Editor
 - [ ] Reusable loot, interaction, lock and crime-trigger components with Inspector configuration
 - [ ] Reusable content prefabs and validation tooling
 
-## Multiplayer and release (deferred)
-- [x] Existing server-authoritative inventory architecture and owner-only storage dimensions
-- [ ] Owner-only item state and validated interactions; prevent duplication
-- [ ] Dynamic storage multiplayer isolation and regression of original 18 isolation checks
-- [ ] Multiplayer integration of completed gameplay loop, dedicated server testing, persistence and security
-- [ ] City playtests, pre-alpha, alpha, beta and release milestones
+## ⚪ Deferred
 
-## Maintenance
-Add newly agreed features here; mark implemented and tested separately in development records. Do not treat example prices, loot weights, lock difficulty or alarm timings as finalized balance. This initial backlog consolidates available discussions; older roadmap choices whose exact wording was not recoverable remain to be reconciled.
+| Feature | Reason |
+|---|---|
+| Dynamic storage multiplayer isolation | Gameplay-first development decision. |
+| Regression of original 18 isolation checks | Retest during multiplayer validation. |
+| Multiplayer integration and dedicated server testing | After playable gameplay loop; retain current authoritative architecture. |
+| Multiplayer persistence/security verification | After core interaction integration. |
+| Animation refinement, modeling and graphics polish | Gameplay first. |
+| City playtests, pre-alpha, alpha, beta and release milestones | Later development stages. |
+
+## Maintenance rules
+
+- Move a feature between sections as its verified status changes; do not duplicate it.
+- Split broad features into narrow completed milestones when only part is done.
+- Mark fully implemented only when its stated acceptance scope is satisfied; record outstanding multiplayer testing separately.
+- Keep the current focus at the top, and development logs as the evidence trail.
+- Do not treat example prices, loot weights, lock difficulty or alarm times as final.
+- This consolidates available discussions; older decisions not fully recoverable and unverified existing implementation must be reconciled before asserting completion.
