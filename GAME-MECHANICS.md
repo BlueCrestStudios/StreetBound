@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.4, Step 6 — display stored items in the inventory UI. Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
+> **Current focus:** Phase 3.5.4, Step 7 — item selection (proposed next step; Step 6 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
 
 ## 🟢 Implemented
 
@@ -24,6 +24,7 @@
 | Manual storage tester | Equip backpack, equip vest, remove test equipment; add bandage action compiled and worked on Host. |
 | Inventory opening and closing | Existing Tab handling, local player detection and selective input blocking in UI controller. |
 | Owner-only capacity variables | Server-writable backpack columns/rows and vest pouch count implemented. |
+| Stored item synchronization and display (Step 6) | Codex-reported Host validation: owner-only server-written item list; names, quantities, placement, rotation and vest pouches render correctly; same-capacity stack update and one label per item confirmed. Zero Console errors; remote-client replication not tested. |
 
 ## 🟡 Needs work
 
@@ -33,11 +34,10 @@
 | Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
 | Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
-| **Stored item display (CURRENT)** | Grid generation, item position and quantity data; test bandage added | Show item names, stack counts, dimensions and positions in UI. |
 | Inventory drag/drop and equipment interaction | Backend methods exist | Add UI selection, dragging, dropping, rotation, stacking and equip/unequip controls. |
 | Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
 | Hotbar | UI container and item eligibility field exist | Implement assignment and use. |
-| Inventory network architecture | Server authority and owner-only capacity fields | Owner-only item data, validated requests, duplication prevention; integration deferred. |
+| Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view now implemented; validated requests, duplication prevention and remote-client validation remain. |
 | Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
 
 ## 🔴 Not started
