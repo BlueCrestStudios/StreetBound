@@ -65,7 +65,7 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Hotel or owned-home respawn choice (detailed rules pending)
 
 ### Interactions, loot and security
-- [ ] Configurable loot interaction modes: open container UI, instant collection, smash-and-grab auto-transfer (e.g. jewelry display cases), search-and-collect and locked access. Reuse authoritative inventory placement; prevent duplicate collection. Overflow behavior configurable; dropping excess loot proposed, not finalized.
+- [ ] Configurable loot interaction modes: open container UI, instant collection, smash-and-grab (e.g. jewelry display cases), search-and-collect and locked access. Automatic sources reference reusable loot pools, not populated inventories; generate items on interaction only when valid placement/stack capacity permits, with no overflow items or stored leftovers. Server-authoritative collection, depletion/respawn state and duplicate prevention. Define roll limits and no-space/retry policy during implementation.
 - [ ] Universal interaction component
 - [ ] Universal lootable GameObject component (SB_LootContainer): name, grid dimensions, loot table, ownership, interaction range
 - [ ] Fixed and randomized loot; weighted reusable loot tables, quantities and location-specific pools
