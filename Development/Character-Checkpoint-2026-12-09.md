@@ -1,6 +1,6 @@
 # StreetBound character and animation checkpoint — December 9, 2026
 
-**Resume at Step 9.12: create SB_AnimationEventRelay.cs.** Female model integration is in progress; initial host test produced missing OnLand receiver errors. The relay was proposed in chat but creation, compilation, attachment and testing have not been confirmed. Do not restart the rig or controller setup.
+**Latest active task: custom female walk in Cascadeur (see evening update below).** Earlier Step 9.12 animation event relay remains unverified. Female model integration is in progress; initial host test produced missing OnLand receiver errors. The relay was proposed in chat but creation, compilation, attachment and testing have not been confirmed. Do not restart the rig or controller setup.
 
 Previous checkpoints: [player movement and camera](Player-Checkpoint-2026-12-05.md); [paused inventory](Inventory-Checkpoint-2026-12-04.md). Prior character rig and walking experiments are already recorded in Development-Log.md under December 6–7. This is the subsequent development delta. Dates and results reflect available session records; local Unity files and runtime have not been independently inspected.
 
@@ -65,3 +65,8 @@ public class SB_AnimationEventRelay : MonoBehaviour
 4. Then continue distinct walking control, directional movement, crouch, simple sliding and parkour. Those remain design goals, not completed systems.
 
 Keep original controller and rig fallback. No screenshots, purchased animation assets or Unity source files committed here. This checkpoint records the state and proposed relay code, not a verified local implementation.
+
+## Evening update — December 9
+**Latest active task: custom female walk in Cascadeur.** Creator reports custom female idle working in-game and is now creating `SB_Female_Walk_01.casc` at 30 FPS, frames 0–32, as an in-place looping walk. Idle includes subtle breathing, head/shoulder, weight-shift and finger motion according to the session recap. Walk authoring is in progress; export, Unity import, looping quality and gameplay validation are not confirmed. Jog/sprint should be regression-tested with the custom idle. The earlier Step 9.12 relay remains an outstanding verification item: no recovered evidence establishes whether it was implemented or whether landing errors cleared. Do not restart completed character setup.
+
+Recovered UAL1 test details: Bake Axis Conversion enabled, Humanoid, Create From This Model, root motion node `Armature/root`, Loop Time and Loop Pose enabled; Mirror and Foot IK off in the standalone walking state. Creator confirmed both feet bend naturally in that test, and jog and sprint clips play correctly. These observations do not establish a definitive root cause or production rig foot alignment; production controller retains its own Foot IK setting. Exact root-transform bake settings remain unverified.
