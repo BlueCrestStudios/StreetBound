@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.4, Step 7 — item selection (proposed next step; Step 6 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
+> **Current focus:** Phase 3.5.4, Step 8 — inventory drag-and-drop (next proposed step; Step 7 Host validation passed). Gameplay first; single Host testing, preserve server authority. No animation or graphics polishing now.
 
 ## 🟢 Implemented
 
@@ -25,6 +25,7 @@
 | Inventory opening and closing | Existing Tab handling, local player detection and selective input blocking in UI controller. |
 | Owner-only capacity variables | Server-writable backpack columns/rows and vest pouch count implemented. |
 | Stored item synchronization and display (Step 6) | Codex-reported Host validation: owner-only server-written item list; names, quantities, placement, rotation and vest pouches render correctly; same-capacity stack update and one label per item confirmed. Zero Console errors; remote-client replication not tested. |
+| Inventory item selection (Step 7) | Codex-reported single Host test: instance-ID selection, full footprint including rotated multi-cell hit testing, vest selection, empty-cell/close/removal clearing, stack update retains selection; zero Console errors. |
 
 ## 🟡 Needs work
 
@@ -34,7 +35,7 @@
 | Sprint and stamina | Initial Host sprint test passed; stamina HUD hidden | Verify full stamina and movement behavior. |
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
 | Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Connect to player interactions and test end-to-end. |
-| Inventory drag/drop and equipment interaction | Backend methods exist | Add UI selection, dragging, dropping, rotation, stacking and equip/unequip controls. |
+| Inventory drag/drop and equipment interaction | Backend methods and local item selection exist | Add inventory-only dragging, placement, rotation, stacking and equip/unequip controls. Manual ground dropping prohibited. |
 | Item sprites and world models | Asset fields exist | Connect inventory icons, world prefab spawning, held and equipped models. |
 | Hotbar | UI container and item eligibility field exist | Implement assignment and use. |
 | Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view now implemented; validated requests, duplication prevention and remote-client validation remain. |
