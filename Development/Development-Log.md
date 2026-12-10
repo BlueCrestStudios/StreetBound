@@ -61,3 +61,7 @@ Retrospective compiled December 3, 2026; updated December 9. Dates refer to deve
 - Duplicated CoreAnimator controller as SB_PlayerAnimator; retained existing Speed parameter, movement-driven CoreAnimator script, jump/landing and turn states. Four new locomotion clips and provisional thresholds accepted on original rig in Host gameplay.
 - Nested female rig under Armature_Core, configured its own avatar/controller, redirected network Animator and VisualsAddon references, disabled original geometry and Animator while preserving fallback. Cleared material sets to retain outfit materials.
 - First integrated host test reported missing OnLand receivers on Walk_N_Land and Run_N_Land. Proposed child Animation Event Relay; creation and test pending. See [current checkpoint](Character-Checkpoint-2026-12-09.md) for exact Step 9.12 and validation requirements. Earlier December 6–7 walking/foot-placement observations remain historical; definitive fix not established.
+
+### December 9 — Evening custom animation work
+- Recovered standalone UAL1 setup and creator confirmation that both feet bend naturally in the corrected walking test; jog and sprint also passed. Production retargeting remains separately unverified.
+- Creator confirmed custom female idle working in-game. Began custom in-place looping walk in Cascadeur (`SB_Female_Walk_01.casc`, 30 FPS, frames 0–32). Walk completion/export/import not confirmed. See the evening update in [character checkpoint](Character-Checkpoint-2026-12-09.md). Relay completion and integrated landing regression remain unverified.
