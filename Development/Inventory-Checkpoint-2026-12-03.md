@@ -56,4 +56,4 @@ SB_NetworkInventory.cs (existing Networking folder) derives from NetworkBehaviou
 5. Resume playtest environment, gameplay systems, external playtest/security/optimization and community preparation before final city build.
 
 ## Development workflow
-Developer controls design and implementation; AI provides technical guidance. One step at a time, complete replacement scripts, explain purpose and new concepts, test before adding dependencies. Preserve working systems; do not rename/move assets or create redundant folders without approval. Documentation is not a backup of local Unity project files.
+Developer controls design and implementation. Work one step at a time, document purpose and new concepts, and test before adding dependencies. Preserve working systems; do not rename/move assets or create redundant folders without approval. Documentation is not a backup of local Unity project files.
