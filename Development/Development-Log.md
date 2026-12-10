@@ -65,3 +65,9 @@ Retrospective compiled December 3, 2026; updated December 9. Dates refer to deve
 ### December 9 — Evening custom animation work
 - Recovered standalone UAL1 setup and creator confirmation that both feet bend naturally in the corrected walking test; jog and sprint also passed. Production retargeting remains separately unverified.
 - Creator confirmed custom female idle working in-game. Began custom in-place looping walk in Cascadeur (`SB_Female_Walk_01.casc`, 30 FPS, frames 0–32). Walk completion/export/import not confirmed. See the evening update in [character checkpoint](Character-Checkpoint-2026-12-09.md). Relay completion and integrated landing regression remain unverified.
+
+## December 10 — Inventory interaction
+- Phase 3.5.4 Step 6: owner-only server-written stored item list and UI rendering; Host verified 6×3 backpack, two vest pouches, bandage stack ×1 to ×2, and rotated 1×2 pistol at (3,1).
+- Step 7: local selection by instance ID, whole-footprint highlight, multi-cell hit testing and selection clearing/preservation verified on Host.
+- Step 8.1: backpack-only drag and drop, snapped preview, valid/invalid feedback and authoritative movement validation. Host verified rotated item movement, occupied/out-of-bounds rejection, cancellation, unchanged stack quantity and rejection of stale source positions, unknown IDs and vest IDs. Modified SB_inventoryUIController.cs, SB_NetworkInventory.cs and SB_InventoryGrid.cs. Final Console clean; Play Mode exited. Earlier repeating null reference was not present in final check; exact fix not documented. Remote-client validation deferred.
+- Next proposed step: 8.2, item rotation during backpack drag. No manual inventory-to-ground dropping.
