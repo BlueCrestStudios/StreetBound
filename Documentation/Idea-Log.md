@@ -43,3 +43,8 @@ Initial retrospective recorded 2026-12-03 from available prior discussions. Desi
 
 ## New entries
 Use a stable SB identifier, date, creator's idea, design status, implementation status, and unresolved questions. Append dated changes rather than erasing prior decisions. Proposed features remain separate until accepted.
+
+## In-game developer tools — proposed December 10, 2026
+- Creator requested in-game developer tools alongside Unity editor tooling. Proposed configurable developer panel with player health/damage, item grants, loot source inspection/reset, and diagnostics for existing systems; additional world, economy and vehicle controls as corresponding systems become available.
+- Proposed F10 binding, not finalized. Developer-only actions must use authorized server-side commands and existing validated gameplay APIs; exclude or disable development actions in public production builds. UI presentation remains configurable. No manual inventory-to-ground dropping or physical weight system.
+- Implementation not started; schedule a focused first version after the current consumables batch, subject to approval and available development capacity.
