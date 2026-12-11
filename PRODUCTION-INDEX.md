@@ -17,10 +17,10 @@ Start here. This index links the authoritative records rather than duplicating e
 ## 2. Current production focus
 
 - Last reported completed checkpoint: Configuration Manager V1, 36 sources and single-Host regression passed.
-- Next recommended checkpoint: economy and merchants; creator combat playtest reported successful. Production death/respawn policies remain unresolved.
+- Next resume checkpoint: verify final Configuration Manager refinement (dedicated Player Controls, context-sensitive fields, stable IDs, visual cleanup and empty Loot Tables category); then economy and merchants. Creator combat playtest passed; Netcode destruction warning requires investigation.
 - First playable objective: a basic gas station robbery, loot collection, escape and sale of loot.
 - Asset priority: reusable gas station exterior/interior, storage props, starter equipment, item icons and collectible items.
-- Pending organizational work: expand individual asset backlog, finish UI asset categories, audit existing configurability, and review existing assets before creating replacements.
+- Pending organizational work: expand individual asset backlog, finish UI asset categories, complete remaining configuration verification, and review existing assets before creating replacements.
 - Multiplayer and dedicated-server regression, standalone build exclusion verification for developer tools, and visual polish remain outstanding.
 
 For current implementation evidence, consult the [mechanics dashboard](GAME-MECHANICS.md) and [development log](Development/Development-Log.md). Do not infer completion from an assigned task.
@@ -67,7 +67,7 @@ The backlog is still being expanded; it is not an exhaustive inventory of finish
 | Health damage tester | Tools → StreetBound → Testing → Apply 25 Damage to Host | Host damage validation |
 | Road Network Tool | [Tool documentation](Development/Road-Network-Tool.md) | Existing road-generation workflow |
 
-Use Inspector fields, ScriptableObjects, custom editors and input actions for appropriate tunable gameplay properties. Separate UI presentation from gameplay logic. Inventory is grid/slot based with no physical weight or encumbrance. Security and server-authority safeguards must not be bypassable. Full configurability audit remains pending.
+Use Inspector fields, ScriptableObjects, custom editors and input actions for appropriate tunable gameplay properties. Separate UI presentation from gameplay logic. Inventory is grid/slot based with no physical weight or encumbrance. Security and server-authority safeguards must not be bypassable. V1 configuration audit completed within reported discovery scope; final refinement, full process restart and large-catalog verification remain pending.
 
 ## 6. Production standards
 
