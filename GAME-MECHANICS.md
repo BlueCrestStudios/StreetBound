@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Configuration Manager V1 and combat/survival passed reported single-Host validation; creator combat playtest passed. Next proposed phase: economy and merchants. Production death/respawn policy and remote-client validation remain open.
+> **Current focus:** Creator combat playtest passed; Configuration Manager V1 Host regression passed and refinement screenshots show editable properties. Verify final manager refinement before economy and merchants. Netcode destruction warning, production death/respawn and remote-client validation remain open.
 
 ## 🟢 Implemented
 
@@ -31,12 +31,12 @@
 | Cross-storage transfers (8.3) | Host-tested backpack-to-vest, vest-to-backpack and pouch-to-pouch moves; identity/quantity preserved; occupied/incompatible destinations rejected. |
 | Stack splitting and merging (8.4) | Quantity selector creates split instance; merge preserves receiving ID and stack maximum; remainder retained; full storage and stale requests safe. |
 | Equipment interaction (8.5) | Pistol slot restrictions, filled vest removal blocked, empty vest capacity removed/restored on unequip/re-equip. |
-| Hotbar assignment (8.6) | Weapon slots mirror equipment; eligible item assignments follow instance across storage and clear on removal by merge; selection local. Actual item use pending. |
-| Personal G-hover transfer (8.7) | First compatible available cell in other personal container; no click, no repeat/return loop within hold, full destination unchanged, stale requests rejected. External destination priority undecided. |
+| Hotbar assignment (8.6) | Weapon slots mirror equipment; eligible item assignments follow instance across storage and clear on removal by merge; selection local. Weapon/consumable use subsequently Host-tested. |
+| Personal G-hover transfer (8.7) | First compatible available cell in other personal container; no click, no repeat/return loop within hold, full destination unchanged, stale requests rejected. External routing subsequently Host-tested: backpack then vest. |
 | Personal inventory regression (8.8) | Host selection, rendering, synchronization, cancellation, Space rotation, jumping and movement with inventory open, initialization and shutdown passed. Zero compilation errors; two known JumpLand/OnLand runtime errors remain. Remote-client testing deferred. |
 | Universal interaction and prompts (3.5.5 Steps 1–2) | Integrated SB_NetworkInteractable with existing Blocks interaction and left-mouse binding; distance, availability and permission rejection; prompt hides on access loss. |
 | Controlled world pickups (Step 3) | Pickup remains when storage unavailable, collected exactly once when space available; SB_BandagePickup prefab. |
-| Fixed-content loot containers (Step 4) | SB_LootContainer server-owned grid with Inspector-configured stacks; SB_SupplyCrate prefab; weighted loot and persistence not implemented. |
+| Fixed-content loot containers (Step 4) | SB_LootContainer server-owned grid with Inspector-configured stacks; SB_SupplyCrate prefab; Randomized loot subsequently Host-tested; restart persistence remains pending. |
 | External inventory UI and transfers (Steps 5–6) | Existing grid renderer reused; rotated footprints, names, quantities; bidirectional dragging, rotation and merging; invalid placements and stale sessions rejected; session revoked on close/range loss. |
 | External G-hover transfers (Step 7) | External to backpack first then compatible vest; personal to open crate; full destination unchanged; no bounce within hold; personal routing restored on close. |
 | World interaction regression (Step 8) | Reported Host regression passed for previous inventory features, movement, jump, initialization and shutdown. Zero compilation errors; known OnLand runtime error remains; remote-client behavior untested. |
@@ -70,6 +70,7 @@
 | Item sprites and world models | Asset fields exist | Controlled pickup prefab tested; inventory icons and held/equipped models remain. |
 | Hotbar gameplay use | Weapon selection and consumable activation Host-tested | Additional item effects, input and remote-client validation. |
 | Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view and validated transfer requests implemented in tested scope; broader duplication prevention, rate limits and remote-client validation remain. |
+| Configuration Manager refinement | Editable fields visible in creator screenshots; no dedicated Player Controls page visible | Verify final refinement, context-sensitive item fields, stable IDs, empty Loot Tables category, restart persistence and scale. |
 | Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
 
 ## 🔴 Not started
