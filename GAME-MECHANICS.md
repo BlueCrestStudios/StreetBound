@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.7 and Phase 3.6 Steps 1–13 passed reported single-Host validation. Next: creator playtest, then economy and merchants. Production death/respawn policy, remote-client testing and visual polish remain open.
+> **Current focus:** Configuration Manager V1 and combat/survival passed reported single-Host validation; creator combat playtest passed. Next proposed phase: economy and merchants. Production death/respawn policy and remote-client validation remain open.
 
 ## 🟢 Implemented
 
@@ -56,6 +56,8 @@
 | Death and development respawn (Steps 9–10) | Death blocked combat, movement, interaction and item use. Development respawn restored health and controls while preserving equipment, inventory and remaining five magazine rounds. Production consequences and respawn rules unresolved. |
 | Combat test fixtures and developer tools (Steps 11–12) | SB_PlayTest target and supply fixtures; developer combat tools integrated; authorization verified. |
 | Combat and survival regression (Step 13) | All checkpoints compiled and passed reported single-Host testing. Zero compilation errors; final Console recorded one known JumpLand/OnLand error. Play Mode off. Remote-client validation pending. |
+
+| Configuration Manager V1 | Configuration Manager V1: Tools → StreetBound → Configuration Manager; 36 discovered sources across Content, Gameplay, World, Economy (reserved), Systems. Automatic provider registration, asset import/rename/move/delete discovery, search/filter/sort, unique targets, original-asset editing, Undo/Redo and disk persistence verified. Creation supports items, loot tables, consumable effects and weapons; duplicated items receive fresh IDs. Active Input System Tab/G bindings and walk/jump stamina costs (3/10 defaults) exposed; legacy fallback unchanged. Component discovery covers supported prefabs and loaded scenes. No permanent loot table found; temporary fixtures removed. Single-Host combat/inventory regression passed; zero final errors, one editor WebSocket warning. Full process restart, large-catalog performance and remote-client validation not exercised. Editor extension: ISBConfigurationProvider, example SB_ItemConfigurationProvider, Providers.md under Assets/_StreetBound/Editor/ConfigurationManager/. |
 
 ## 🟡 Needs work
 
