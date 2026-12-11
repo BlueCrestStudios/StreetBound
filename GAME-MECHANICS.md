@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.6 — reusable loot tables and automatic loot sources (proposed next phase). Phase 3.5.5 Steps 1–8 passed reported single-Host validation. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
+> **Current focus:** Phase 3.5.6 loot generation passed reported single-Host validation; resolve loot lifecycle design decisions before proceeding to health and consumables. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
 
 ## 🟢 Implemented
 
@@ -40,6 +40,11 @@
 | External inventory UI and transfers (Steps 5–6) | Existing grid renderer reused; rotated footprints, names, quantities; bidirectional dragging, rotation and merging; invalid placements and stale sessions rejected; session revoked on close/range loss. |
 | External G-hover transfers (Step 7) | External to backpack first then compatible vest; personal to open crate; full destination unchanged; no bounce within hold; personal routing restored on close. |
 | World interaction regression (Step 8) | Reported Host regression passed for previous inventory features, movement, jump, initialization and shutdown. Zero compilation errors; known OnLand runtime error remains; remote-client behavior untested. |
+| Item rarity and base monetary value (3.5.6 Steps 1–2) | Five rarity levels, non-negative value; existing serialized assets preserved with Common/zero defaults; weights independent. |
+| Weighted loot tables and randomized containers (Steps 3–4) | Reusable tables; fixed/random/mixed modes. Seeded 2,000-roll test: weight 3 won 1,520 times versus weight 1 at 480; quantities bounded, invalid entries excluded, reopening did not reroll. |
+| Automatic loot and replenishment (Steps 5–6) | Backpack then compatible vest; partial capacity accepted 18 of 24 rolled units; no loot UI or physical overflow. Duplicate claims rejected; timed crates replenished with fresh IDs. Current implementation spends cycle on valid zero-fit search and discards partial remainder. Retry policy and persistence across restarts undecided. |
+| Loot Table Editor (Step 7) | Tools → StreetBound → Loot Tables; asset creation/editing, rarity/value and normalized probabilities; saved 25%/75% test and invalid-row exclusion verified. |
+| Loot generation regression (Step 8) | Reported Host checks passed for pickups, transfers, stacks, equipment, hotbar, rotation, quick transfer, movement, jump and shutdown. Zero compilation errors; final Console clear, known OnLand error reproduced during jump testing. Temporary test assets removed; remote-client validation deferred. |
 
 ## 🟡 Needs work
 
@@ -68,8 +73,6 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Inventory persistence and transaction validation
 
 ### Item creation and economy
-- [ ] Item rarity: proposed Common, Uncommon, Rare, Epic, Legendary
-- [ ] Editable base monetary value per item, separate from rarity and spawn chance
 - [ ] Item effects, durability/condition, trade permissions and legal/contraband classification (proposed)
 - [ ] Earn, spend and persist in-game money
 - [ ] Shops, buying/selling, merchant pricing multipliers and player trading
@@ -79,9 +82,8 @@ Features below are planned or proposed, with no confirmed implementation in the 
 - [ ] Hotel or owned-home respawn choice (detailed rules pending)
 
 ### Interactions, loot and security
-- [ ] Configurable loot interaction modes: open container UI, instant collection, smash-and-grab (e.g. jewelry display cases), search-and-collect and locked access. Automatic sources reference reusable loot pools, not populated inventories; generate items on interaction only when valid placement/stack capacity permits, with no overflow items or stored leftovers. Server-authoritative collection, depletion/respawn state and duplicate prevention. Define roll limits and no-space/retry policy during implementation.
-- [ ] Randomized loot; weighted reusable loot tables, quantities and location-specific pools (fixed Inspector contents implemented).
-- [ ] Configurable loot respawning and persistent personal containers
+- [ ] Integrate automatic loot with destructible displays, search animations and locked access; capacity-aware automatic collection already Host-tested. No stored leftover items or physical overflow.
+- [ ] Loot lifecycle policy and persistent personal containers: decide zero-fit retries, empty crate access, and depletion persistence across server restarts. Timed and one-time spawned-lifetime cycles implemented.
 - [ ] Remote-client validation and request rate-limit audit for G-hover transfers; personal and external Host routing implemented.
 - [ ] Universal lockable component independent of loot containers
 - [ ] Interactive skill-based lockpicking with difficulty and tool durability/breakage
@@ -109,7 +111,6 @@ Features below are planned or proposed, with no confirmed implementation in the 
 
 ### Developer tools
 - [ ] Central StreetBound Item & Economy Editor: asset assignment, rarity, pricing, bulk balancing and validation
-- [ ] Loot Table Editor
 - [ ] Reusable loot, interaction, lock and crime-trigger components with Inspector configuration
 - [ ] Reusable content prefabs and validation tooling
 
