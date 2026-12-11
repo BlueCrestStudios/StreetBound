@@ -20,3 +20,8 @@ Use neutral, feature-focused development documentation and commit messages; omit
 - New configurable systems should register or link their settings through this central entry point. Reuse authoritative serialized settings rather than duplicate configuration data.
 - Use clear field labels, units, helpful tooltips, sensible defaults and validation messages. Support safe creation/duplication of assets where appropriate, with Undo and normal Unity asset persistence.
 - Preserve existing Inspector workflows and tools. Do not expose security bypasses or silently alter runtime balance. The manager is a planned implementation, not an existing tool.
+
+### Automatic configuration discovery
+- The planned Configuration Manager must automatically discover supported configuration assets and reflect asset creation, deletion, moves and changes using Unity editor asset lifecycle notifications and refresh on domain reload/window open. Avoid continuous project-wide scanning; provide a manual refresh fallback.
+- New gameplay systems must register a configuration provider/category as part of their implementation, with stable identifiers, labels and links to authoritative serialized data. New assets of registered types must appear without manual manager edits. Do not expose arbitrary internal fields or security bypasses.
+- Include configuration discovery and registration in each new system's acceptance tests; verify additions, deletion, reload and no duplicate entries. Report any unsupported configuration types. The central manager is not implemented yet.
