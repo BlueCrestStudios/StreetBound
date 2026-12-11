@@ -42,3 +42,10 @@ For inventory test counts and paused work, see the [December 4 checkpoint](Inven
 ### December 10 — Inventory rotation test
 - ANIM-001 remains open: three JumpLand OnLand receiver errors on SB_Female_Outfit_01 during Host jump testing. Rotation and jump isolation passed; animation repair deferred.
 - Prior inventory Update null reference did not recur during initialization or Host shutdown in Step 8.2; root cause not documented.
+
+### December 10 — Current validation superseding earlier inventory entries
+- INV-002–005: owner-only stored-item snapshots, authoritative movement and stale-request rejection, dynamic grids, drag/rotation, transfers, stack operations, hotbar and crate/pickup interaction passed reported single-Host tests. Cross-client security, persistence, reconnect and manual ground dropping remain unverified or unimplemented; do not close these broad issues.
+- TEST-002: pickup and crate interaction passed Host tests; door-specific and remote-client validation remain pending.
+- INV-007: aim/fire/interact separation, reload and cancellation passed reported Host tests; remote validation pending.
+- Combat/survival: Phase 3.5.7 and 3.6 Steps 1–13 passed single-Host checks; production death/respawn policy, remote-client validation and visual weapon feedback remain unverified. Developer Console standalone-build exclusion requires validation.
+- ANIM-001: one known JumpLand/OnLand error remained in final combat test. See [development log](Development-Log.md).
