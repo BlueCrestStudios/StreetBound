@@ -14,3 +14,9 @@ Use neutral, feature-focused development documentation and commit messages; omit
 - New systems must follow this standard. Audit previously implemented systems incrementally and report hardcoded values or configuration gaps before targeted refactoring. Do not rebuild working systems or expand a current milestone without approval.
 - Inventory capacity remains grid/slot based; no physical weight or encumbrance system.
 - Report configurable fields, asset locations, defaults and any exceptions in development handoffs.
+
+## Configuration discoverability and usability
+- Provide a central Unity Tools → StreetBound → Configuration Manager entry point for developer-facing configuration. Organize by system, with searchable categories and direct access to existing assets/editors.
+- New configurable systems should register or link their settings through this central entry point. Reuse authoritative serialized settings rather than duplicate configuration data.
+- Use clear field labels, units, helpful tooltips, sensible defaults and validation messages. Support safe creation/duplication of assets where appropriate, with Undo and normal Unity asset persistence.
+- Preserve existing Inspector workflows and tools. Do not expose security bypasses or silently alter runtime balance. The manager is a planned implementation, not an existing tool.
