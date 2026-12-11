@@ -16,8 +16,8 @@ Start here. This index links the authoritative records rather than duplicating e
 
 ## 2. Current production focus
 
-- Last reported completed checkpoint: Developer Console V1, single-Host tested.
-- Next assigned development batch: finish consumables and healing, then Phase 3.6 combat and survival. Completion is not yet reported.
+- Last reported completed checkpoint: Phase 3.5.7 and Phase 3.6 Steps 1–13, combat and survival, single-Host tested.
+- Next recommended checkpoint: creator playtest of the combat and survival loop, followed by economy and merchants. Production death/respawn policies remain unresolved.
 - First playable objective: a basic gas station robbery, loot collection, escape and sale of loot.
 - Asset priority: reusable gas station exterior/interior, storage props, starter equipment, item icons and collectible items.
 - Pending organizational work: expand individual asset backlog, finish UI asset categories, audit existing configurability, and review existing assets before creating replacements.
