@@ -43,3 +43,9 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - Added weighted loot generation, loot table editor, health/damage and authorized Developer Console V1.
 - Phase 3.5.7 and 3.6 Steps 1–13: reported single-Host combat, reload, bandage, armor, death and development respawn tests passed. Remote-client and standalone console exclusion validation remain pending; OnLand error persists.
 - See [development log](Development/Development-Log.md) for detailed results.
+
+### December 10 — Production tools and creator review
+- Configuration Manager V1: 36 sources, automatic provider and asset discovery, search/filter/sort, original-source editing, Undo/Redo and disk persistence; reported Host regression passed.
+- Creator combat playtest passed; in-scene network object destruction warning recorded for investigation.
+- Manager screenshots confirm visible properties after refinement; dedicated Player Controls page absent. Final usability refinement pending verification.
+- Created separate asset production board, dedicated UI backlog, and central production index. Backlog expansion remains pending.
