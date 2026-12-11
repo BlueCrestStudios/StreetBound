@@ -49,3 +49,9 @@ For inventory test counts and paused work, see the [December 4 checkpoint](Inven
 - INV-007: aim/fire/interact separation, reload and cancellation passed reported Host tests; remote validation pending.
 - Combat/survival: Phase 3.5.7 and 3.6 Steps 1–13 passed single-Host checks; production death/respawn policy, remote-client validation and visual weapon feedback remain unverified. Developer Console standalone-build exclusion requires validation.
 - ANIM-001: one known JumpLand/OnLand error remained in final combat test. See [development log](Development-Log.md).
+
+### December 10 evening — new review findings
+- NET-004 (open): creator playtest screenshot showed in-scene NetworkObject destruction warning; identify object and call site before applying lifecycle fix. No functional failure reported. Do not blanket-replace destruction calls.
+- CFG-001 (partial): initial missing component fields now visible in reviewed screenshots (Jump Ability and other entries); full refined catalog/save/regression report not received. Dedicated Player Controls page absent in creator review. Final refinement proposed, completion unverified.
+- CFG-002 (open validation): full Unity process restart persistence, large-catalog performance, legacy input fallback and future provider coverage remain unverified. One editor WebSocket warning after compilation in V1 report; subsequent queries succeeded.
+- Production death/respawn, remote-client validation, standalone developer-console exclusion, loot lifecycle persistence/retry policy, and ANIM-001 remain open.
