@@ -16,8 +16,8 @@ Start here. This index links the authoritative records rather than duplicating e
 
 ## 2. Current production focus
 
-- Last reported completed checkpoint: Phase 3.5.7 and Phase 3.6 Steps 1–13, combat and survival, single-Host tested.
-- Next recommended checkpoint: creator playtest of the combat and survival loop, followed by economy and merchants. Production death/respawn policies remain unresolved.
+- Last reported completed checkpoint: Configuration Manager V1, 36 sources and single-Host regression passed.
+- Next recommended checkpoint: economy and merchants; creator combat playtest reported successful. Production death/respawn policies remain unresolved.
 - First playable objective: a basic gas station robbery, loot collection, escape and sale of loot.
 - Asset priority: reusable gas station exterior/interior, storage props, starter equipment, item icons and collectible items.
 - Pending organizational work: expand individual asset backlog, finish UI asset categories, audit existing configurability, and review existing assets before creating replacements.
@@ -59,6 +59,7 @@ The backlog is still being expanded; it is not an exhaustive inventory of finish
 
 | Tool or setting | Location / access | Verified scope |
 |---|---|---|
+| Configuration Manager V1 | Tools → StreetBound → Configuration Manager | Automatic discovery, original-asset editing, search and provider registration; 36 sources verified |
 | Loot Table Editor | Unity: Tools → StreetBound → Loot Tables | Reusable loot tables, relative spawn chance, quantities and probability preview |
 | Developer Console V1 | F10 in authorized local Editor Host | Player health, inventory grants/equipment, marked test loot sources |
 | Developer Console settings | Assets/_StreetBound/Developer/Editor/SB_DeveloperConsoleSettings.asset | Toggle key, default amounts, item registry |
