@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.7 Steps 1–4 passed reported single-Host validation. Next: consumable effects, bandage usage, hotbar activation and health HUD. No physical item weight or encumbrance. Multiplayer and visual polish deferred.
+> **Current focus:** Developer Console V1 passed reported single-Host validation. Resume Phase 3.5.7 Steps 5–6 (consumables and bandages). Gameplay first; no physical weight; multiplayer and visual polish deferred.
 
 ## 🟢 Implemented
 
@@ -48,6 +48,8 @@
 | Inventory capacity audit (3.5.7 Step 1) | Entirely grid/slot based; no physical carrying weight. Visible loot probability fields renamed Relative Spawn Chance; 3 of 4 remains 75%. |
 | Health and damage foundation (Steps 2–3) | Existing Blocks Health reused with server-written current/max values; configured max 125, bounds clamping, invalid damage and owner-list Health spoof rejection verified on Host. Developer tool applies exactly 25 damage. Zero health leaves player active pending death system. |
 | Health foundation regression (Step 4) | Backpack/vest capacity, crate transfers, stack merging, initialization and shutdown passed; zero final Console errors. Client permissions checked on Host only. |
+
+| Developer Console V1 | Developer Console V1: reported single-Host validation passed for configurable F10 UI Toolkit panel, authorized local Editor Host commands, authorization revocation, player health/damage/heal/set/god mode, searchable five-item registry, capacity-aware grants, compatible test equipment, confirmed inventory clearing, marked test loot source inspection/reset/regeneration and shutdown with panel open. Settings: Assets/_StreetBound/Developer/Editor/SB_DeveloperConsoleSettings.asset; layout/style: SB_DeveloperConsole.uxml and .uss. Extensions use RegisterSection and RunCommand. Player-build exclusion implemented but standalone build validation pending. Zero final Console errors; Play Mode off. |
 
 ## 🟡 Needs work
 
