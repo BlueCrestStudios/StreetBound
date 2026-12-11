@@ -37,3 +37,9 @@ See Development/Development-Log.md for chronological detail and Development/Know
 ### December 9 — Evening animation progress
 - Custom female idle reported working in-game; began authoring custom in-place walk in Cascadeur. Walk completion and gameplay integration pending.
 - Recovered corrected standalone UAL1 walking setup and both-feet validation; production foot alignment remains unverified.
+
+## December 10 — Host-tested gameplay foundation
+- Implemented inventory selection, drag/rotation, cross-storage transfers, stack operations, equipment and hotbar; external pickup, crate and automatic loot interactions.
+- Added weighted loot generation, loot table editor, health/damage and authorized Developer Console V1.
+- Phase 3.5.7 and 3.6 Steps 1–13: reported single-Host combat, reload, bandage, armor, death and development respawn tests passed. Remote-client and standalone console exclusion validation remain pending; OnLand error persists.
+- See [development log](Development/Development-Log.md) for detailed results.
