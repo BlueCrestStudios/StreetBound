@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Phase 3.5.6 loot generation passed reported single-Host validation; resolve loot lifecycle design decisions before proceeding to health and consumables. Gameplay first; preserve server authority; multiplayer and visual polish deferred.
+> **Current focus:** Phase 3.5.7 Steps 1–4 passed reported single-Host validation. Next: consumable effects, bandage usage, hotbar activation and health HUD. No physical item weight or encumbrance. Multiplayer and visual polish deferred.
 
 ## 🟢 Implemented
 
@@ -45,6 +45,9 @@
 | Automatic loot and replenishment (Steps 5–6) | Backpack then compatible vest; partial capacity accepted 18 of 24 rolled units; no loot UI or physical overflow. Duplicate claims rejected; timed crates replenished with fresh IDs. Current implementation spends cycle on valid zero-fit search and discards partial remainder. Retry policy and persistence across restarts undecided. |
 | Loot Table Editor (Step 7) | Tools → StreetBound → Loot Tables; asset creation/editing, rarity/value and normalized probabilities; saved 25%/75% test and invalid-row exclusion verified. |
 | Loot generation regression (Step 8) | Reported Host checks passed for pickups, transfers, stacks, equipment, hotbar, rotation, quick transfer, movement, jump and shutdown. Zero compilation errors; final Console clear, known OnLand error reproduced during jump testing. Temporary test assets removed; remote-client validation deferred. |
+| Inventory capacity audit (3.5.7 Step 1) | Entirely grid/slot based; no physical carrying weight. Visible loot probability fields renamed Relative Spawn Chance; 3 of 4 remains 75%. |
+| Health and damage foundation (Steps 2–3) | Existing Blocks Health reused with server-written current/max values; configured max 125, bounds clamping, invalid damage and owner-list Health spoof rejection verified on Host. Developer tool applies exactly 25 damage. Zero health leaves player active pending death system. |
+| Health foundation regression (Step 4) | Backpack/vest capacity, crate transfers, stack merging, initialization and shutdown passed; zero final Console errors. Client permissions checked on Host only. |
 
 ## 🟡 Needs work
 
@@ -66,7 +69,7 @@ Features below are planned or proposed, with no confirmed implementation in the 
 ### Player and combat
 - [ ] Simple sliding and limited omnidirectional movement
 - [ ] Parkour (vaulting/mantling proposed)
-- [ ] Health, damage, healing, consumables, death and respawning
+- [ ] Healing, consumables, death and respawning (health/damage foundation Host-tested).
 - [ ] Weapons, ammunition, aiming, firing, reloading and damage
 - [ ] Primary/secondary weapon and protective equipment gameplay integration
 - [ ] Future controlled world spawning and lifecycle integration; manual player inventory-to-ground dropping prohibited. Discard and death loot behavior undecided.
