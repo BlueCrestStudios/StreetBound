@@ -5,3 +5,12 @@ The creator is the creative director. During StreetBound discussions, capture ne
 Repository scope: document only StreetBound's original development and Bluecrest's own work. Exclude external game names, comparisons, screenshots, assets, and source-specific references from all documentation and historical backlogs. Record only creator-approved StreetBound design intent; do not recast external references as approved specifications.
 
 Use neutral, feature-focused development documentation and commit messages; omit unnecessary descriptions of development assistance tools. Preserve accurate validation scope and any required disclosures.
+
+## Mandatory configurability standard
+
+- All developer-tunable gameplay values and content should be data-driven and editable without source changes, using validated Inspector fields, reusable ScriptableObjects, or appropriate custom editors. Avoid hardcoded balance values and duplicated configuration. Preserve existing serialized assets and sensible defaults.
+- Keep UI layout, styling, icons and presentation separate from gameplay and networking logic. Use configurable input actions for rebindable controls where practical.
+- Validate configuration ranges, references and compatibility; maintain server authority over gameplay settings. Security checks, transaction integrity, ownership validation and anti-duplication safeguards must not be bypassable through content settings.
+- New systems must follow this standard. Audit previously implemented systems incrementally and report hardcoded values or configuration gaps before targeted refactoring. Do not rebuild working systems or expand a current milestone without approval.
+- Inventory capacity remains grid/slot based; no physical weight or encumbrance system.
+- Report configurable fields, asset locations, defaults and any exceptions in development handoffs.
