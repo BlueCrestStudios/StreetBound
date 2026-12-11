@@ -11,7 +11,7 @@
 | 🔴 NOT STARTED | Planned feature with no confirmed implementation in the available record. |
 | ⚪ DEFERRED | Intentionally postponed. |
 
-> **Current focus:** Developer Console V1 passed reported single-Host validation. Resume Phase 3.5.7 Steps 5–6 (consumables and bandages). Gameplay first; no physical weight; multiplayer and visual polish deferred.
+> **Current focus:** Phase 3.5.7 and Phase 3.6 Steps 1–13 passed reported single-Host validation. Next: creator playtest, then economy and merchants. Production death/respawn policy, remote-client testing and visual polish remain open.
 
 ## 🟢 Implemented
 
@@ -51,6 +51,12 @@
 
 | Developer Console V1 | Developer Console V1: reported single-Host validation passed for configurable F10 UI Toolkit panel, authorized local Editor Host commands, authorization revocation, player health/damage/heal/set/god mode, searchable five-item registry, capacity-aware grants, compatible test equipment, confirmed inventory clearing, marked test loot source inspection/reset/regeneration and shutdown with panel open. Settings: Assets/_StreetBound/Developer/Editor/SB_DeveloperConsoleSettings.asset; layout/style: SB_DeveloperConsole.uxml and .uss. Extensions use RegisterSection and RunCommand. Player-build exclusion implemented but standalone build validation pending. Zero final Console errors; Play Mode off. |
 
+| Consumables, hotbar activation and health HUD (3.6 Steps 1–3) | Configurable bandage healing and duration; successful healing consumed exactly one bandage, invalid and duplicate use/cancellation tested. Hotbar activation and health HUD integrated. |
+| Weapon configuration and combat (Steps 4–8) | Configurable weapon attributes, equipment, aiming, firing, ammunition/reloading, damage and armor. Host loop loaded six rounds and damaged test target; cancellation, invalid requests, vest protection and god mode passed. |
+| Death and development respawn (Steps 9–10) | Death blocked combat, movement, interaction and item use. Development respawn restored health and controls while preserving equipment, inventory and remaining five magazine rounds. Production consequences and respawn rules unresolved. |
+| Combat test fixtures and developer tools (Steps 11–12) | SB_PlayTest target and supply fixtures; developer combat tools integrated; authorization verified. |
+| Combat and survival regression (Step 13) | All checkpoints compiled and passed reported single-Host testing. Zero compilation errors; final Console recorded one known JumpLand/OnLand error. Play Mode off. Remote-client validation pending. |
+
 ## 🟡 Needs work
 
 | Feature | What exists | Remaining work |
@@ -60,7 +66,7 @@
 | Crouch and directional locomotion | Movement foundation | Verify existing support and complete missing behaviors. |
 | Inventory backend | Unique instances, placement, movement, transfer, rotation, stacking, equipment, removal and validation methods | Core personal/external interactions Host-tested; persistence, global ownership/security and remote-client validation remain. |
 | Item sprites and world models | Asset fields exist | Controlled pickup prefab tested; inventory icons and held/equipped models remain. |
-| Hotbar gameplay use | Assignment and local selection Host-tested | Weapon and consumable use integration remains. |
+| Hotbar gameplay use | Weapon selection and consumable activation Host-tested | Additional item effects, input and remote-client validation. |
 | Inventory network architecture | Server authority and owner-only capacity fields | Owner-only stored item view and validated transfer requests implemented in tested scope; broader duplication prevention, rate limits and remote-client validation remain. |
 | Road Network Tool | Existing editor tool | Verify current capabilities and any outstanding persistence/regeneration improvements. |
 
@@ -71,8 +77,8 @@ Features below are planned or proposed, with no confirmed implementation in the 
 ### Player and combat
 - [ ] Simple sliding and limited omnidirectional movement
 - [ ] Parkour (vaulting/mantling proposed)
-- [ ] Healing, consumables, death and respawning (health/damage foundation Host-tested).
-- [ ] Weapons, ammunition, aiming, firing, reloading and damage
+- [ ] Production death consequences and respawn rules; development death/respawn and healing Host-tested.
+- [ ] Combat balancing, additional weapon content and remote-client validation; core weapon loop Host-tested.
 - [ ] Primary/secondary weapon and protective equipment gameplay integration
 - [ ] Future controlled world spawning and lifecycle integration; manual player inventory-to-ground dropping prohibited. Discard and death loot behavior undecided.
 - [ ] Inventory persistence and transaction validation
