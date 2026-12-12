@@ -55,3 +55,6 @@ For inventory test counts and paused work, see the [December 4 checkpoint](Inven
 - CFG-001 (partial): initial missing component fields now visible in reviewed screenshots (Jump Ability and other entries); full refined catalog/save/regression report not received. Dedicated Player Controls page absent in creator review. Final refinement proposed, completion unverified.
 - CFG-002 (open validation): full Unity process restart persistence, large-catalog performance, legacy input fallback and future provider coverage remain unverified. One editor WebSocket warning after compilation in V1 report; subsequent queries succeeded.
 - Production death/respawn, remote-client validation, standalone developer-console exclusion, loot lifecycle persistence/retry policy, and ANIM-001 remain open.
+
+### December 11 review — animation status
+- ANIM-004 and visual polish remain deferred for gameplay focus. Subsequent experimental breathing clip export/import encountered floor and leg alignment problems; creator reported deleting that session's Unity animation work. Current asset retention and earlier idle integration require inspection before resuming. See [character checkpoint](Character-Checkpoint-2026-12-09.md).
