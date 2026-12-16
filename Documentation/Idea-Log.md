@@ -55,3 +55,6 @@ Developer Console V1: reported single-Host validation passed for configurable F1
 
 ## Central StreetBound Configuration Manager — proposed
 Creator requires configurable tools to be easy to find and use. Proposed Tools → StreetBound → Configuration Manager with searchable system categories, existing asset/editor links, clear labels/units/tooltips, validation, safe asset creation and duplication, and extensible registration for future systems. Reuse existing data; no parallel settings store. Initial scope: inventory, items, loot, health, weapons, equipment, controls, UI and developer settings where available. Economy and future systems register as implemented. Implementation pending.
+
+### Configuration Manager implementation update (December 10 milestone; reconciled December 15)
+V1 is implemented and reported Host-tested: 36 discovered sources, automatic providers, original-source editing, Undo/Redo and disk persistence. The preceding proposal is historical. Dedicated Player Controls, context-sensitive item fields, stable ID protection and final usability regression remain unverified; full restart and large-catalog validation are outstanding. See [development log](../Development/Development-Log.md) and [known issues](../Development/Known-Issues.md).
