@@ -118,3 +118,8 @@ Added SB_ConfigurationManager.cs, Manager.uss, SB_ConfigCatalog.cs, SB_GameConfi
 
 ## December 11 review — character history and experimental rollback
 - Backfilled December 8–9 clothing weighting and deformation corrections in the [character checkpoint](Character-Checkpoint-2026-12-09.md). Creator deferred visual polish for gameplay; subsequent breathing-animation import experiment was unsuccessful and its Unity work was reportedly deleted. Earlier playback tests remain historical, not proof of current integration.
+
+## December 20 — Development direction and economy evidence review
+- Creator is exploring private multiplayer for family and friends first, with full live multiplayer later. Businesses must not be operated by players; NPC-operated businesses with player share ownership remain the design direction. Exact player count, hosting, NPC scope and rollout are proposals, not approved implementation details. Preserve server authority.
+- Recovered December 11 conversation recap reports playable banking/ATMs and tested merchant cash/bank backend. Merchant UI, pawnshops, fences, selling, laundering, offline processing, fixtures, developer tools and regression remained pending in that recap. This is reported progress, not independently validated; exact test scope and configuration-manager refinement status require recovery. Creator requested the complete approved economy rather than a reduced prototype and fail-closed production authentication.
+- Quaternius Downtown City MegaKit was evaluated for art fit; actual Unity import and locomotion integration are not established by the recovered record. December 8–9 character history remains in the existing checkpoint.
