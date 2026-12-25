@@ -58,3 +58,12 @@ Creator requires configurable tools to be easy to find and use. Proposed Tools �
 
 ### Configuration Manager implementation update (December 10 milestone; reconciled December 15)
 V1 is implemented and reported Host-tested: 36 discovered sources, automatic providers, original-source editing, Undo/Redo and disk persistence. The preceding proposal is historical. Dedicated Player Controls, context-sensitive item fields, stable ID protection and final usability regression remain unverified; full restart and large-catalog validation are outstanding. See [development log](../Development/Development-Log.md) and [known issues](../Development/Known-Issues.md).
+
+## December 20 — private multiplayer and business operation direction
+- Creator is considering a private multiplayer phase for family and friends before a later full live-multiplayer release. This is a rollout direction, not an implementation commitment; hosting model, player cap, costs and schedule remain undecided.
+- Businesses must not be operated by players. NPC-operated businesses are the required direction; player ownership through shares remains desired. Keep business operations and economy authoritative on the server. Do not create player-managed merchant operations.
+- Status: design direction recorded; implementation not started/verified. Preserve the complete approved economy rather than reducing it to a smaller prototype.
+
+## December 24 — asset and character status clarification
+- December 8–9 clothing, rigging, foot troubleshooting and locomotion playback are already documented in [Character-Checkpoint-2026-12-09.md](../Development/Character-Checkpoint-2026-12-09.md). Standalone clip playback is not equivalent to completed production character integration.
+- Quaternius Downtown City MegaKit was evaluated for suitability; actual Unity import and scene integration remain unconfirmed.

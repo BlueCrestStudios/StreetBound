@@ -58,3 +58,8 @@ For inventory test counts and paused work, see the [December 4 checkpoint](Inven
 
 ### December 11 review — animation status
 - ANIM-004 and visual polish remain deferred for gameplay focus. Subsequent experimental breathing clip export/import encountered floor and leg alignment problems; creator reported deleting that session's Unity animation work. Current asset retention and earlier idle integration require inspection before resuming. See [character checkpoint](Character-Checkpoint-2026-12-09.md).
+
+### December 24 — reconciliation notes
+- Character/animation: the December 9 checkpoint already records both-feet bending in the standalone UAL1 test and walk/jog/sprint playback. This does not close production female foot alignment, integrated landing-event receiver, footstep relay, remote-client animation or final rig regression. The later breathing-animation import experiment was reported rolled back; do not treat that experiment as complete.
+- Quaternius Downtown City MegaKit: import and in-project validation are not confirmed. This is a pending verification item, not a confirmed defect.
+- Economy: banking/ATMs playable and merchant cash/bank backend tested are conversation-reported only. End-to-end persistence, merchant UI, sale/pawn/fence/laundering flows, offline processing and multiplayer regression are not established by that report.

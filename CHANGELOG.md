@@ -49,3 +49,9 @@ See Development/Development-Log.md for chronological detail and Development/Know
 - Creator combat playtest passed; in-scene network object destruction warning recorded for investigation.
 - Manager screenshots confirm visible properties after refinement; dedicated Player Controls page absent. Final usability refinement pending verification.
 - Created separate asset production board, dedicated UI backlog, and central production index. Backlog expansion remains pending.
+
+## December 24 — recovered development records
+- Reconciled the December 8–9 character preparation and locomotion tests against the existing character checkpoint; see [Character-Checkpoint-2026-12-09.md](Development/Character-Checkpoint-2026-12-09.md). Existing records already include clothing deformation/weight corrections, foot/shoe troubleshooting, rig setup and standalone walk/jog/sprint playback. Integrated landing events, production foot alignment and network animation remain unverified.
+- Quaternius Downtown City MegaKit was evaluated, but Unity import and integration are not confirmed.
+- Banking/ATMs playable and merchant cash/bank backend tested are retained as December 11 conversation-reported progress, not independently validated. Remaining economy work is tracked in the development log.
+- Private multiplayer first, NPC-operated businesses and player share ownership are recorded as design direction only; no implementation is implied.
