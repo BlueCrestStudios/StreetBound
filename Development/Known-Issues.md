@@ -1,5 +1,5 @@
 # Known issues and outstanding validation
-Current as of December 9, 2026; results are creator-reported. Earlier status is preserved in Git history and the dated checkpoints.
+Current review date: December 31, 2026. Statuses below reconcile creator-reported results and dated checkpoints through December 24; no later verified Unity/runtime results were available. Local Unity files have not been independently inspected.
 
 | ID | Area | Issue / validation | Status |
 |---|---|---|---|

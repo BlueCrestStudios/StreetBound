@@ -1,5 +1,5 @@
 # Development history
-Retrospective compiled December 3, 2026; updated December 9. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
+Retrospective compiled December 3, 2026; chronological records include sessions through December 24 and were reviewed December 31. Dates refer to development sessions; testing is creator-reported unless noted. Local Unity files have not been independently inspected.
 
 ## November 30 — World planning
 - Established three-island city layout, residential north island, denser right island, two banks and three exits.
